@@ -36,7 +36,9 @@ public class ContactPage {
     }
 }
 ```
+
 Use the page class in test script to interact with the web pages.
+
 ```Java
 @Test
 public void inquiryTest_1() {
@@ -50,6 +52,9 @@ public void inquiryTest_1() {
     contact.send();
 }
 ```
+
 After executing the test, the HTML report is generated.
+
+![img](images/HTMLReport.jpg)
 
 ## If you use WebDriver commands directly
