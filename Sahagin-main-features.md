@@ -80,3 +80,41 @@ public void inquiryTest_2() {
 ```
 
 ![img](images/HTMLReport2.jpg)
+
+## If you use your own test framework or wrapper
+
+You have created your own test framework or wrapper and use it? No problem. Simply add the @TestDoc annotation to the method of your test framework.
+
+```Java
+@TestDoc("click element 'css = {cssSelector}'")
+public void clickByCss(String cssSelector) {
+    wd.findElement(By.cssSelector(cssSelector)).click();
+}
+
+@TestDoc("set text '{text}' to element 'name = {name}'")
+public void setTextByName(String name, String text) {
+    wd.findElement(By.name(name)).clear();
+    wd.findElement(By.name(name)).sendKeys(text);
+}
+```
+
+```Java
+@Test
+public void inquiryTest_3() {
+    wd.get("http://www-demo.trident-qa.com/en/contact/");
+    setTextByName("your-name", "test user");
+    setTextByName("your-email", "***@***.com");
+    setTextByName("your-organization", "TRIDENT Inc.");
+    setTextByName("your-subject", "test");
+    setTextByName("your-message", "this is test inquiry");
+    clickByCss("input.wpcf7-submit");
+}
+```
+
+![img](images/HTMLReport3.jpg)
+
+You don't need to stop using your own method or superclass. Sahagin can be easily integrated into other existing various frameworks.
+
+## Show method call hierarchy
+
+Sahagin HTML report can show test method call hierarchy.
