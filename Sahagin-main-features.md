@@ -118,3 +118,8 @@ You don't need to stop using your own method or superclass. Sahagin can be easil
 ## Show method call hierarchy
 
 Sahagin HTML report can show test method call hierarchy.
+
+![img](images/HTMLReport4.jpg)
+
+You can check your common methods detail easily, and this makes it easy for you to understand the test script detail.
+
