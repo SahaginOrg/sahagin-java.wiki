@@ -58,3 +58,23 @@ After executing the test, the HTML report is generated.
 ![img](images/HTMLReport.jpg)
 
 ## If you use WebDriver commands directly
+
+Sahagin automatically adds description to the basic operations such as click or sendKeys. You don't need to add @TestDoc annotations to these operations.
+
+```Java
+@Test
+public void inquiryTest_2() {
+    wd.get("http://www-demo.trident-qa.com/en/contact/");
+    wd.findElement(By.name("your-name")).clear();
+    wd.findElement(By.name("your-name")).sendKeys("test user");
+    wd.findElement(By.name("your-email")).clear();
+    wd.findElement(By.name("your-email")).sendKeys("***@***.com");
+    wd.findElement(By.name("your-organization")).clear();
+    wd.findElement(By.name("your-organization")).sendKeys("TRIDENT Inc.");
+    wd.findElement(By.name("your-subject")).clear();
+    wd.findElement(By.name("your-subject")).sendKeys("test");
+    wd.findElement(By.name("your-message")).clear();
+    wd.findElement(By.name("your-message")).sendKeys("this is test inquiry");
+    wd.findElement(By.cssSelector("input.wpcf7-submit")).click();
+}
+```
