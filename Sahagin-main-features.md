@@ -138,3 +138,19 @@ The error line is shown in red on the HTML report.
 ## View test result on Jenkins
 
 You can add the link to the Sahagin report of each test script on the Jenkins JUnit format test report page by the Sahagin Jenkins plugin.
+
+![img](images/JenkinsSahagin.jpg)
+
+The combination of Jenkins test report and Sahagin report will make it easy to investigate test failures, and to share automated scenario details with your customers or other developers.
+
+## Supported environments
+
+The current latest version of Sahagin only supports Java1.6 or later + JUnit4 + Selenium WebDriver.
+
+If you want support for other test frameworks or languages, please request us by creating new [issue](https://github.com/SahaginOrg/sahagin-java/issues).
+
+Sahagin is designed to be easily extended to other Java test frameworks such as TestNG or other programming languages such as Ruby or Python.
+
+## Next step
+
+Next step is [[Getting started]].
