@@ -1,4 +1,4 @@
-# What is Sahagin
+## What is Sahagin
 
 The short answer is, "The tool which generates readable tabular test result report from the Selenium WebDriver test programs whose method definitions are annotated with the descriptions".
 
