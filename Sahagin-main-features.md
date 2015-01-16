@@ -7,3 +7,49 @@ Although there are many tabular test script maintenance tools such as Selenium I
 Let's dig in with some examples.
 
 ## If you adopt page object pattern
+
+If you use WebDriver, it is recommended to create a class for each web page and define all page actions on it to reduce the cost of test script maintenance. This design pattern is called [page object pattern](https://code.google.com/p/selenium/wiki/PageObjects), and this is popular in test automation.
+
+If you adopt this pattern, add @TestDoc annotation and description to each method defined on each page class.
+
+```Java
+@Page("Contact page")
+public class ContactPage {
+    private WebDriver wd;
+ 
+    public ContactPage(WebDriver wd) {
+        this.wd = wd;
+    }
+	
+    @TestDoc("set name '{name}'")
+    public void setName(String name) {
+        wd.findElement(By.name("your-name")).clear();
+        wd.findElement(By.name("your-name")).sendKeys(name);
+    }
+ 
+    ...
+ 
+    @TestDoc("send inquiry")
+    public void send() {
+        wd.findElement(By.cssSelector(
+                "input.wpcf7-submit")).click();
+    }
+}
+```
+Use the page class in test script to interact with the web pages.
+```Java
+@Test
+public void inquiryTest_1() {
+    wd.get("http://www-demo.trident-qa.com/en/contact/");
+    ContactPage contact = new ContactPage(wd);
+    contact.setName("test user");
+    contact.setMail("***@***.com");
+    contact.setOrganization("TRIDENT Inc.");
+    contact.setSubject("test");
+    contact.setMessage("this is test inquiry");
+    contact.send();
+}
+```
+After executing the test, the HTML report is generated.
+
+## If you use WebDriver commands directly
