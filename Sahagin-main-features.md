@@ -123,3 +123,16 @@ Sahagin HTML report can show test method call hierarchy.
 
 You can check your common methods detail easily, and this makes it easy for you to understand the test script detail.
 
+## Screen capture
+
+Sahagin automatically takes screen captures for each test step annotated with @TestDoc and for test failures.
+
+You can easily check the each test step behaviour on HTML report by moving cursor by the up or down arrow key.
+
+## error line highlight
+
+The error line is shown in red on the HTML report.
+
+![img](images/HTMLReport5.jpg)
+
+## View test result on Jenkins
