@@ -55,6 +55,8 @@ public void inquiryTest_1() {
 
 After executing the test, the HTML report is generated.
 
+***
 ![img](images/HTMLReport.jpg)
+***
 
 ## If you use WebDriver commands directly
