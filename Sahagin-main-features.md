@@ -55,7 +55,7 @@ public void inquiryTest_1() {
 
 After executing the test, the HTML report is generated.
 
-![img](images/HTMLReport.jpg)
+![img](images/HTMLReport1.jpg)
 
 ## If you use WebDriver commands directly
 
@@ -78,3 +78,5 @@ public void inquiryTest_2() {
     wd.findElement(By.cssSelector("input.wpcf7-submit")).click();
 }
 ```
+
+![img](images/HTMLReport2.jpg)
