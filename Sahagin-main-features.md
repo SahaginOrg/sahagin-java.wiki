@@ -129,7 +129,7 @@ Sahagin automatically takes screen captures for each test step annotated with @T
 
 You can easily check the each test step behaviour on HTML report by moving cursor by the up or down arrow key.
 
-## error line highlight
+## Error line highlight
 
 The error line is shown in red on the HTML report.
 
