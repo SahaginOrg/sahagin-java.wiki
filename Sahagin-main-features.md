@@ -136,3 +136,5 @@ The error line is shown in red on the HTML report.
 ![img](images/HTMLReport5.jpg)
 
 ## View test result on Jenkins
+
+You can add the link to the Sahagin report of each test script on the Jenkins JUnit format test report page by the Sahagin Jenkins plugin.
