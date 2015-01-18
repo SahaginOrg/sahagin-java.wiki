@@ -122,10 +122,10 @@ This instance is used to take screen captures.
 ## 4. Create configuration file sahagin.yml
 Create a file "sahagin.yml" on the Java project root directory.
 
-Then change the "testDir" value to the root directory your test files are located.
+Then change the "testDir" value to the directory your test files are located.
 
 ```yaml
-# Sahagin configuration file.
+# Sahagin configuration file written by YAML style.
 
 java:
   # Root directory of test Java files
@@ -136,9 +136,25 @@ java:
 ```
 
 ## 5. Run test and generate report
-Run your JUnit tests with your pom.xml or build.gradle.
+Run your JUnit tests.
 
-Then you will find the report sahagin-rerpot/index.html on the Java project root directory.
+### If you use Maven
+
+Run "mvn test" with your pom.xml.
+
+Note that Maven executes only tests whose file names are "Test*.java" or "*Test.java" or "*TestCase.java" by default.
+
+### If you use Gradle
+
+Run "gradle test" with your build.gradle.
+
+### If you use jar file directory
+
+Run test with the javaagent argument.
+
+### Test result report
+
+The HTML report sahagin-rerpot/index.html is generated on the sahagin.yml directory after the test run.
 
 ## 6. Jenkins plug-in
 
