@@ -156,7 +156,7 @@ Run test with the javaagent argument.
 
 The HTML report sahagin-rerpot/index.html is generated on the sahagin.yml directory after the test run.
 
-<!-- <p><a href="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginEclipseProject.jpg"><img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginEclipseProject.jpg" align="left" height="300px" /></a></p> -->
+<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginEclipseProject.jpg" height="300px" />
 
 ## 6. Set up Jenkins plug-in
 
