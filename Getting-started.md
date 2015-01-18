@@ -1,6 +1,7 @@
-## 1. Set up Java library
+## 1. sahagin.jar dependency and JVM argument setting
 
 ### If you use Maven
+
 Add dependency to your pom.xml file and add test execution JVM argument.
 
 ```xml
@@ -61,32 +62,42 @@ test {
 ### If you use jar file directory
 Download sahagin-0.3.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
 
-You must add JVM argument "-javaagent:\<path to sahagin-0.3.jar\>" when you run JUnit tests.
+You must add JVM argument "-javaagent:\<path to sahagin.jar\>" when you run JUnit tests.
 
 ## 2. Add annotations
 Add @Page annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
-
-You don't need to add annotations to all your classes and methods.
 
 ```java
 import org.sahagin.runlib.external.Page;
 import org.sahagin.runlib.external.TestDoc;
 
-@Page("Data input page")
-public class DataInputPage {
+@Page("Contact page")
+public class ContactPage {
     
-    @TestDoc("Set user name {user}")
-    public void setUserName(String user) {
+    @TestDoc("set name '{name}'")
+    public void setName(String user) {
         ....
     }
     
-    @TestDoc("user name")
-    public String getUserName() {
+    @TestDoc("name")
+    public String getName() {
         ....
     }
 
+    @TestDoc("set mail address '{0}'")
+    public void setMain(String email) {
+        ....
+    }
+
+    ....
 }
 ```
+
+- Methods or classes without the annotations are also displayed on the Sahagin report, so you don't need to add the annotations to all your classes and methods.
+- Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
+- @TestDoc description of the get methods such as "getName" method should be noun such as "name".
+
+
 
 ## 3. Set WebDriver instance before each test method is called
 Set a WebDriver instance used to take screen captures.
