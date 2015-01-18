@@ -139,7 +139,7 @@ The error line is shown in red on the HTML report.
 
 You can add the link to the Sahagin report of each test script on the Jenkins JUnit format test report page by the Sahagin Jenkins plugin.
 
-![img](images/JenkinsSahagin.jpg)
+<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/JenkinsSahagin.jpg" height="300px"/>
 
 The combination of Jenkins test report and Sahagin report will make it easy to investigate test failures, and to share automated scenario details with your customers or other developers.
 
