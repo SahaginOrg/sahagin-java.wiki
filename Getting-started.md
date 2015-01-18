@@ -95,12 +95,13 @@ public class ContactPage {
 
 - Methods or classes without the annotations are also displayed on the Sahagin report, so you don't need to add the annotations to all your classes and methods.
 - Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
-- @TestDoc description of the get methods such as "getName" method should be noun such as "name".
+- @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, "assertEquals(contactPage.getName(), 'user A')" becomes "check that name equals to 'user A'", for example.
 
+## 3. Add single statement to the test set up method
 
-
-## 3. Set WebDriver instance before each test method is called
 Set a WebDriver instance used to take screen captures.
+
+Set up WebDriver instance used in each test to WebDriverAdapter.setAdapter method on JUnit @Before method or other test set up method.
 
 ```java
 import org.sahagin.runlib.external.adapter.webdriver.WebDriverAdapter;
@@ -109,15 +110,16 @@ public class SampleTest {
 
   @Before
   public void setUp() {
-      driver = new FirefoxDriver(); // or any other driver you want to use
-      WebDriverAdapter.setAdapter(driver);
+      wd = new FirefoxDriver();
+      WebDriverAdapter.setAdapter(wd);
       ...
   }
-
 }
 ```
 
-## 4. Create sahagin.yml
+This instance is used to take screen captures.
+
+## 4. Create configuration file sahagin.yml
 Create a file "sahagin.yml" on the Java project root directory.
 
 Then change the "testDir" value to the root directory your test files are located.
