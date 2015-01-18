@@ -142,7 +142,7 @@ Run your JUnit tests.
 
 Run "mvn test" with your pom.xml.
 
-Note that Maven executes only tests whose file names are "Test*.java" or "*Test.java" or "*TestCase.java" by default.
+Note that Maven executes only tests whose file names are "Test\*.java" or "\*Test.java" or "\*TestCase.java" by default.
 
 ### If you use Gradle
 
