@@ -153,4 +153,4 @@ Sahagin is designed to be easily extended to other Java test frameworks such as 
 
 ## Next step
 
-Next step is [[Getting started]].
+The next step is [[Getting started]].
