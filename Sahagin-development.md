@@ -2,7 +2,7 @@
 
 Sahagin can handle various programming languages and test frameworks in a unified way.
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginArchitecture.jpg" height="500px"/>
+<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginArchitecture.jpg" height="450px"/>
 
 The Sahagin runtime library for each language and frameworks generate specified format intermediate data, and sahagin.jar generates HTML report from the data.
 
