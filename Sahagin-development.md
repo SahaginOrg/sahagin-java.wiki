@@ -26,3 +26,6 @@ sahagin-standalone.jar is not release yet. We will release this soon.
 This plug-in generates HTML report from the intermediate data, and adds the link to the HTML report to the Jenkins build result page.
 
 This means that if you run test with sahagin.jar and Jenkins Sahagin plug-in, HTML report generating operation is executed twice. If you feel this is wasteful, skip sahagin.jar HTML report generation by specifying runTestOnly flag in sahagin.yml.
+
+## intermediate data format
+
