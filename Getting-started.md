@@ -7,7 +7,7 @@ Add dependency to your pom.xml file and add test execution JVM argument.
 ```xml
   <properties>
     <!-- use the current latest version --> 
-    <sahagin.version>0.3</sahagin.version>
+    <sahagin.version>0.3.1</sahagin.version>
   </properties>
   ...
   <dependencies>
@@ -37,7 +37,7 @@ Add dependency to your build.gradle file and add test execution JVM argument.
 
 ```groovy
 // use the current latest version
-def sahaginVersion = '0.3'
+def sahaginVersion = '0.3.1'
 
 ...
 
@@ -60,7 +60,7 @@ test {
 ```
 
 ### If you use jar file directory
-Download sahagin-0.3.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
+Download sahagin-0.3.1.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
 
 You must add JVM argument "-javaagent:\<path to sahagin.jar\>" when you run JUnit tests.
 
@@ -168,7 +168,7 @@ First, go to **Manage Jenkins** > **Manage Plugins** > **Available** and find **
 
 <img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/JenkinsUpdateCenter.jpg" width="400px"/>
 
-The current latest version of Sahagin is "0.3". If you should find both version "0.2.1" and "0.3", just ignore "0.2.1" and choose "0.3".
+The current latest version of Sahagin is "0.3.1". If you should find both version "0.2.1" and "0.3.1", just ignore "0.2.1" and choose "0.3.1".
 
 Then, go to the project configuration page, select Post-build Action **Publish Sahagin HTML report**, and specify the path to sahagin.yml.
 
