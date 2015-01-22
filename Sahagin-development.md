@@ -114,9 +114,9 @@ codeBody:
 |*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.<ul><li>**required:** Yes</li></ul>|
 |*name*|Non-qualified simple name of this method.<br>This name is not always unique, especially in case method overload.<ul><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library).<ul><li>**required:** No</li></ul>|
-|*capture*|<ul><li>**required:** No</li><li>**default:** "thisLine"</li></ul>|
-|*argVariables*|<ul><li>**required:** No</li></ul>|
-|*codeBody*|<ul><li>**required:** No</li></ul>|
+|*capture*|Screen capture setting.<br>Screen capture is taken each time TestDoc marked method call has finished.<br>If "capture" value is "thisLine", screen capture is never taken while stepping into the method body. If "capture" value is "stepIn", screen capture is taken even while step into the method body.<br>If you want to take screen capture recursively, specify "stepIn" for each method call step.<ul><li>**required:** No</li><li>**default:** "thisLine"</li></ul>|
+|*argVariables*|Array of the argument variable name of this method.<ul><li>**required:** No</li></ul>|
+|*codeBody*|Array of the method body code line. Source code comment is not included.<ul><li>**required:** No</li></ul>|
 
 TODO: about function without class.
 
