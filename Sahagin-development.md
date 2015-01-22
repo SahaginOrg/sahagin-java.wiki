@@ -76,7 +76,7 @@ YAML format of Class definition in SrcTree is as below:
 
 ```yaml
 key: <class key (unique)>
-name: <qualified class name (unique)>
+qname: <qualified class name (unique)>
 testDoc: <class description>
 type: <class type>
 methodKeys: <method keys>
