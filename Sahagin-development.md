@@ -67,6 +67,8 @@ subClassTable:
 |*rootClassTable*|The class or interface which has root method is called "root class".|no|
 |*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".|no|
 
+If "must" value is "no", the entry can be omitted and the value can be null.
+
 If a method on a superclass is overridden on the subclass of the superclass, both the overridden method and the overriding method must be included in the method table, and both the superclass and subclass must be included in the class table. If the superclass is extended but the method is not overridden, only the overriding method on subclass must be included in the method table.
 
 ### Class definition in SrcTree
