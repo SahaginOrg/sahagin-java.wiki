@@ -27,3 +27,34 @@ This means that if you run test with sahagin.jar and Jenkins Sahagin plug-in, HT
 
 ## intermediate data format
 
+The intermediate data consists of "SrcTree" and "RunResults".
+
+- "SrcTree" is single YAML file which represents test code architecture. This tree does not include any runtime information, and can be generated statically from the test code.
+- "RunResults" are YAML files which represent the run time information of each test method such as screen capture path, error stack lines, and so on.
+
+### SrcTree
+
+SrcTree YAML format is as below:
+
+```yaml
+formatVersion: <Version number>
+subMethodTable:
+  methods:
+  - <Method definition>
+  - <Method definition>
+  .....
+rootMethodTable:
+  methods:
+  - <Method definition>
+  - <Method definition>
+  .....
+rootClassTable:
+  classes:
+  - <Class definition>
+  - <Class definition>
+  .....
+subClassTable:
+  - <Class definition>
+  - <Class definition>
+  .....
+```
