@@ -86,7 +86,7 @@ methodKeys: <method keys>
 |*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes.|
 |*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.|
 |*type*|If this class is marked as Page by @Page annotation or any other marker, this value is "page", otherwise "class".<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<br> If this entry is omitted or this value is null, handled as "class".|
-|*testDoc*|Description of this class specified by the TestDoc or Page marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<br>This entry can be omitted and this value can be null.|
+|*testDoc*|Description of this class specified by the TestDoc or Page marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class (But this behaviour is not implemented yet even on Java Sahagin runtime library).<br>This entry can be omitted and this value can be null.|
 |*methodKeys*|Unique key array of the all methods defined on this class.<br>This array does not include the methods defined on the superclass of this class.<br>This entry can be omitted and this value can be null.<br>|
 
 ### Method definition in SrcTree
@@ -109,9 +109,9 @@ codeBody:
 |entry|description|
 | ------------- | ------------- |
 |*classKey*|Unique key of the class on which this method is defined.|
-|*key*||
-|*name*||
-|*testDoc*||
+|*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.|
+|*name*|Non-qualified simple name of this method.<br>This name is not always unique, especially in case method overload.|
+|*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library).<br>This entry can be omitted and this value can be null.|
 |*capture*||
 |*argVariables*||
 |*codeBody*||
