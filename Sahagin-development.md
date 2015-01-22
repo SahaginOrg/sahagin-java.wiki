@@ -61,11 +61,11 @@ subClassTable:
 
 |key|detail|
 | ------------- | ------------- |
-|*formatVersion*|The intermediate data is only temporary data, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format change has been introduced.<br>This document is written about the format version "0.4".<ul><li>**required:** yes</li></ul>|
-|*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.<ul><li>**required:** no</li></ul>|
-|*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<ul><li>**required:** no</li></ul>|
-|*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**required:** no</li></ul>|
-|*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".<ul><li>**required:** no</li></ul>|
+|*formatVersion*|The intermediate data is only temporary data, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format change has been introduced.<br>This document is written about the format version "0.4".<ul><li>**required:** Yes</li></ul>|
+|*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.<ul><li>**required:** No</li></ul>|
+|*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<ul><li>**required:** No</li></ul>|
+|*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**required:** No</li></ul>|
+|*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".<ul><li>**required:** No</li></ul>|
 
 If "must" value is "no", the entry can be omitted and the value can be null.
 
@@ -85,11 +85,11 @@ methodKeys: <method keys>
 
 |entry|description|
 | ------------- | ------------- |
-|*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes.|
-|*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.|
-|*type*|If this class is marked as Page by @Page annotation or any other marker, this value is "page", otherwise "class".<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<br> If this entry is omitted or this value is null, handled as "class".|
-|*testDoc*|Description of this class specified by the TestDoc or Page marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class (But this behaviour is not implemented yet even on Java Sahagin runtime library).<br>This entry can be omitted and this value can be null.|
-|*methodKeys*|Unique key array of the all methods defined on this class.<br>This array does not include the methods defined on the superclass of this class.<br>This entry can be omitted and this value can be null.<br>|
+|*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes.<ul><li>**required:** Yes</li></ul>|
+|*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.<ul><li>**required:** Yes</li></ul>|
+|*type*|If this class is marked as Page by @Page annotation or any other marker, this value is "page", otherwise "class".<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<ul><li>**required:** No. Default value is "class"</li></ul>|
+|*testDoc*|Description of this class specified by the TestDoc or Page marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class (But this behaviour is not implemented yet even on Java Sahagin runtime library).<ul><li>**required:** No</li></ul>|
+|*methodKeys*|Unique key array of the all methods defined on this class.<br>This array does not include the methods defined on the superclass of this class.<ul><li>**required:** No</li></ul>|
 
 ### Method definition in SrcTree
 
