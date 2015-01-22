@@ -62,13 +62,13 @@ subClassTable:
 - **formatVersion**  
   The intermediate data is not for persistence, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file. Usually, this number is the same as the version number of Sahagin release this format change has been introduced.
 - **rootMethodTable**   
-  In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions. The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.
+  In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions. The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4. This entry can be omitted and this value can be null.
 - **subMethodTable**   
-  The method which is annotated with @TestDoc annotation (or any other TestDoc marker. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".
+  The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method". This entry can be omitted and this value can be null.
 - **rootClassTable**   
-  The class which has root method is called "root class".
+  The class which has root method is called "root class". This entry can be omitted and this value can be null.
 - **subClassTable**   
-  The class which has sub method but does not have any root method is called "sub class".
+  The class which has sub method but does not have any root method is called "sub class". This entry can be omitted and this value can be null.
 
 ### Class definition in SrcTree
 
@@ -77,10 +77,19 @@ YAML format of Class definition in SrcTree is as below:
 ```yaml
 key: <class key (unique)>
 qname: <qualified class name (unique)>
-testDoc: <class description>
 type: <class type>
+testDoc: <class description>
 methodKeys: <method keys>
 ```
+
+- **key**   
+  Unique key for this class. This key is arbitrary, but must be unique in all root classes and sub classes.
+- **qname**   
+  Qualified name of the class. Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework. Qualified name of the class must be unique in all root classes and sub classes.
+- **type**   
+  If the class is marked as Page by @Page annotation or any other marker, this value is "page", otherwise "class". If this entry is omitted or this value is null, handled as "class".
+- **testDoc**   
+  Description of the class specified by the TestDoc or Page marker. This entry can be omitted and this value can be null.  
 
 ### Method definition in SrcTree
 
@@ -98,5 +107,7 @@ codeBody:
   - <CodeLine definition>
   ...
 ```
+
+TODO: about function without class.
 
 ### SrcTree and RunResults example
