@@ -95,7 +95,7 @@ public class ContactPage {
 
 - Methods or classes without the annotations are also displayed on the Sahagin report, so you don't need to add the annotations to all your classes and methods.
 - Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
-- @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, "assertEquals(contactPage.getName(), 'user A')" becomes "check that name equals to 'user A'", for example.
+- @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, `assertEquals(contactPage.getName(), 'user A')` becomes "check that name equals to 'user A'", for example.
 
 ## 3. Add single statement to the test set up method
 
