@@ -59,8 +59,13 @@ subClassTable:
   .....
 ```
 
-- **formatVersion:** The intermediate data is not for persistence, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file. Usually, this number is the same as the version number of Sahagin release this format change has been introduced.
-- **rootMethodTable:** In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions. The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.
-- **subMethodTable:** The method which is annotated with @TestDoc annotation (or any other TestDoc marker. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".
-- **rootClassTable:** The class which has root method is called "root class".
-- **subClassTable:** The class which has sub method but does not have any root method is called "sub class". 
+- **formatVersion**  
+  The intermediate data is not for persistence, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file. Usually, this number is the same as the version number of Sahagin release this format change has been introduced.
+- **rootMethodTable**   
+  In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions. The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.
+- **subMethodTable**   
+  The method which is annotated with @TestDoc annotation (or any other TestDoc marker. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".
+- **rootClassTable**   
+  The class which has root method is called "root class".
+- **subClassTable**   
+  The class which has sub method but does not have any root method is called "sub class". 
