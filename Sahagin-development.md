@@ -61,7 +61,7 @@ subClassTable:
 
 |entry|description|
 | ------------- | ------------- |
-|*formatVersion*|The intermediate data is not for persistence, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release this format change has been introduced.|
+|*formatVersion*|The intermediate data is not for persistence, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release this format change has been introduced.<br>This document is written about the format version "0.4".|
 |*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.<br>This entry can be omitted and this value can be null.|
 |*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<br>This entry can be omitted and this value can be null.|
 |*rootClassTable*|The class which has root method is called "root class".<br>This entry can be omitted and this value can be null.|
@@ -85,6 +85,7 @@ methodKeys: <method keys>
 |*qname*|Qualified name of the class.<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.|
 |*type*|If the class is marked as Page by @Page annotation or any other marker, this value is "page", otherwise "class".<br>If this entry is omitted or this value is null, handled as "class".|
 |*testDoc*|Description of the class specified by the TestDoc or Page marker.<br>This entry can be omitted and this value can be null.|
+|*methodKeys*|Unique key array of the all methods defined on this class.<br>This array does not include the methods defined on the superclass of this class.<br>This entry can be omitted and this value can be null.<br>|
 
 ### Method definition in SrcTree
 
