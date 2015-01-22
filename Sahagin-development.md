@@ -42,21 +42,21 @@ rootMethodTable:
   methods:
   - <Method definition>
   - <Method definition>
-  .....
+  ...
 subMethodTable:
   methods:
   - <Method definition>
   - <Method definition>
-  .....
+  ...
 rootClassTable:
   classes:
   - <Class definition>
   - <Class definition>
-  .....
+  ...
 subClassTable:
   - <Class definition>
   - <Class definition>
-  .....
+  ...
 ```
 
 - **formatVersion**  
@@ -68,4 +68,35 @@ subClassTable:
 - **rootClassTable**   
   The class which has root method is called "root class".
 - **subClassTable**   
-  The class which has sub method but does not have any root method is called "sub class". 
+  The class which has sub method but does not have any root method is called "sub class".
+
+### Class definition in SrcTree
+
+YAML format of Class definition in SrcTree is as below:
+
+```yaml
+key: <class key (unique)>
+name: <qualified class name (unique)>
+testDoc: <class description>
+type: <class type>
+methodKeys: <method keys>
+```
+
+### Method definition in SrcTree
+
+YAML format of Method definition in SrcTree is as below:
+
+```yaml
+classKey: <class key>
+key: <method key (unique)>
+name: <not qualified method name (non-unique)>
+testDoc: <method description>
+capture: <capture style>
+argVariables: <argument variable names>
+codeBody:
+  - <CodeLine definition>
+  - <CodeLine definition>
+  ...
+```
+
+### SrcTree and RunResults example
