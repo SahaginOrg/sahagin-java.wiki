@@ -61,7 +61,7 @@ subClassTable:
 
 |entry|description|must|
 | ------------- | ------------- | ------------- |
-|*formatVersion*|The intermediate data is not for persistence, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format change has been introduced.<br>This document is written about the format version "0.4".|yes|
+|*formatVersion*|The intermediate data is only temporary data, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format change has been introduced.<br>This document is written about the format version "0.4".|yes|
 |*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.|no|
 |*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".|no|
 |*rootClassTable*|The class or interface which has root method is called "root class".|no|
