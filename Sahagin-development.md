@@ -67,7 +67,7 @@ subClassTable:
 |*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**required:** No</li></ul>|
 |*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".<ul><li>**required:** No</li></ul>|
 
-If "must" value is "no", the entry can be omitted and the value can be null.
+If **required** value is "No", the entry can be omitted and the value can be null.
 
 If a method on a superclass is overridden on the subclass of the superclass, both the overridden method and the overriding method must be included in the method table, and both the superclass and subclass must be included in the class table. If the superclass is extended but the method is not overridden, only the overriding method on subclass must be included in the method table.
 
@@ -114,9 +114,9 @@ codeBody:
 |*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.<ul><li>**required:** Yes</li></ul>|
 |*name*|Non-qualified simple name of this method.<br>This name is not always unique, especially in case method overload.<ul><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library).<ul><li>**required:** No</li></ul>|
-|*capture*||
-|*argVariables*||
-|*codeBody*||
+|*capture*|<ul><li>**required:** No</li><li>**default:** "thisLine"</li></ul>|
+|*argVariables*|<ul><li>**required:** No</li></ul>|
+|*codeBody*|<ul><li>**required:** No</li></ul>|
 
 TODO: about function without class.
 
