@@ -111,7 +111,7 @@ codeBody:
 |*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*name*|Non-qualified simple name of this method.<br>This name is not always unique, especially in case method overload.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
-|*capture*|Screen capture setting.<br>Screen capture is taken each time TestDoc marked method call has finished.<dl><dt>"thisLine"</dt><dd>Screen capture is never taken while stepping into the method body.</dd><dt>"stepIn"</dt><dd>Screen capture is taken even while step into the method body. If you want to take screen capture recursively, specify "stepIn" for each method call step.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn")</li><li>**required:** No</li><li>**default:** "thisLine"</li></ul>|
+|*capture*|Screen capture setting.<br>Screen capture is taken each time sub method call has finished.<dl><dt>"thisLine"</dt><dd>Screen capture is never taken while stepping into the method body.</dd><dt>"stepIn"</dt><dd>Screen capture is taken even while step into the method body. If you want to take screen capture recursively, specify "stepIn" for each method call step.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn")</li><li>**required:** No</li><li>**default:** "thisLine"</li></ul>|
 |*argVariables*|List of the argument variable name of this method.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
 |*codeBody*|List of the method body code line. Source code comment is not included.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
 
@@ -143,7 +143,7 @@ type: <code line type>
 |entry|description|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of method marked by TestDoc marker.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
+|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
 
 ### "string" type Code additional definition
 
@@ -214,6 +214,24 @@ Each YAML file represents the test method run result. The YAML file for the not 
 YAML format for the root method name file is as below:
 
 ```yaml
+formatVersion: <version number>
+rootMethodKey: <method key>
+runFailures:
+- <RunFailure definition>
+- <RunFailure definition>
+...
+lineScreenCaptures:
+- <LineScreenCapture definition>
+- <LineScreenCapture definition>
+...
 ```
+
+|entry|description|
+| ------------- | ------------- |
+|*formatVersion*|The format specification version number of this YAML file.<br>See the one of SrcTree definition for detail.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*rootMethodKey*|<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*runFailures*|<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+|*lineScreenCaptures*|<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+
 
 ### SrcTree and RunResults example
