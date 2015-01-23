@@ -174,7 +174,7 @@ thisInstance: <Code definition>
 | ------------- | ------------- |
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
-|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name.<ul><li>**type:** map</li><li>**required:** No</li></ul>|
+|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** map</li><li>**required:** No</li></ul>|
 
 ### "arg" type Code additional definition
 
@@ -187,5 +187,7 @@ argIndex: <method argument index>
 |entry|description|
 | ------------- | ------------- |
 |*argIndex*|Index of the method argument this Code definition represents. The index number starts with 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+
+### RunResults
 
 ### SrcTree and RunResults example
