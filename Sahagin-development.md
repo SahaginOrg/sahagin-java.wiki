@@ -74,8 +74,6 @@ If a method on a superclass is overridden on the subclass of the superclass, bot
 
 ### Class definition in SrcTree
 
-YAML format of Class definition in SrcTree is as below:
-
 ```yaml
 key: <class key (unique)>
 qname: <qualified class name (unique)>
@@ -88,13 +86,11 @@ methodKeys: <method keys>
 | ------------- | ------------- |
 |*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|<dl><dt>"page"</dt><dd>This class is marked as Page by @Page annotation or any other marker.</dd><dt>"class"</dt><dd>Otherwise.</dd></dl>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<ul><li>**type:** string ("page" or "class")</li><li>**required:** No</li><li>**default:** "class"</li></ul>|
+|*type*|<dl><dt>"page"</dt><dd>This class is marked as Page by @Page annotation or any other marker.</dd><dt>"class"</dt><dd>Other.</dd></dl>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<ul><li>**type:** string ("page" or "class")</li><li>**required:** No</li><li>**default:** "class"</li></ul>|
 |*testDoc*|Description of this class specified by the TestDoc or Page marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*methodKeys*|Unique key list of the all methods defined on this class.<br>This list does not include the methods defined on the superclass of this class.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
 
 ### Method definition in SrcTree
-
-YAML format of Method definition in SrcTree is as below:
 
 ```yaml
 classKey: <class key>
@@ -123,6 +119,8 @@ Methods in SrcTree always must be linked to some Class, and even if target progr
 
 ### CodeLine definition in SrcTree
 
+Each code line for single statement.
+
 ```yaml
 startLine: <code start line number>
 endLine: <code end line number>
@@ -132,7 +130,7 @@ code: <Code definition>
 |entry|description|
 | ------------- | ------------- |
 |*startLine*|Star line number of this code line. This number for the first code line is 1, not 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
-|*endLine*|End line number of this code line. If a code statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*endLine*|End line number of this code line. If a statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 |*code*|The actual content of this code line.<ul><li>**type:** map</li><li>**required:** Yes</li></ul>|
 
 ### Code definition in SrcTree
@@ -145,8 +143,7 @@ type: <code line type>
 |entry|description|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|Original source code.<ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
-
+|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of m ethod marked by TestDoc marker.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
 
 ### "string" type Code additional definition
 
