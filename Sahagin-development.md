@@ -190,4 +190,30 @@ argIndex: <method argument index>
 
 ### RunResults
 
+RunResults consist of many YAML files and parent directories containing the files. The directory structure is as below:
+
+```
+<RunResults top dir>
+ |
+ +-- <qualified root class name dir>
+ |  |
+ |  +-- <simple root method name YAML file>
+ |  +-- <simple root method name YAML file>
+ |  ...
+ |
+ +-- <qualified root class name dir>
+ |  |
+ |  ...
+ ...
+```
+
+Each YAML file represents the test method run result. The YAML file for the not executed or skipped test is not required.
+ 
+### Root method name YAML file for RunResults
+
+YAML format for the root method name file is as below:
+
+```yaml
+```
+
 ### SrcTree and RunResults example
