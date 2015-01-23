@@ -42,22 +42,22 @@ rootMethodTable:
   methods:
   - <Method definition>
   - <Method definition>
-  ...
+  - ...
 subMethodTable:
   methods:
   - <Method definition>
   - <Method definition>
-  ...
+  - ...
 rootClassTable:
   classes:
   - <Class definition>
   - <Class definition>
-  ...
+  - ...
 subClassTable:
   classes:
   - <Class definition>
   - <Class definition>
-  ...
+  - ...
 ```
 
 |key|detail|
@@ -102,7 +102,7 @@ argVariables: <argument variable names>
 codeBody:
   - <CodeLine definition>
   - <CodeLine definition>
-  ...
+  - ...
 ```
 
 |entry|description|
@@ -166,7 +166,7 @@ methodKey: <string value>
 args:
 - <Code definition>
 - <Code definition>
-...
+- ...
 thisInstance: <Code definition>
 ```
 
@@ -199,11 +199,11 @@ RunResults consist of many YAML files and parent directories containing the file
  |  |
  |  +-- <simple root method name YAML file>
  |  +-- <simple root method name YAML file>
- |  ...
+ |  +-- ...
  |
  +-- <qualified root class name dir>
  |  |
- |  ...
+ |  +-- ...
  ...
 ```
 
@@ -219,11 +219,11 @@ rootMethodKey: <method key>
 runFailures:
 - <RunFailure definition>
 - <RunFailure definition>
-...
+- ...
 lineScreenCaptures:
 - <LineScreenCapture definition>
 - <LineScreenCapture definition>
-...
+- ...
 ```
 
 |entry|description|
@@ -241,7 +241,7 @@ stackTrace: <error stack trace string>
 stackLines:
 - <StackLine definition>
 - <StackLine definition>
-...
+- ...
 ```
 
 |entry|description|
@@ -251,5 +251,14 @@ stackLines:
 |*stackLines*|Structured stack trace information of this run failure. The top element of this list represents the stack top code line, which is most recently called code line.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
 
 ### LineScreenCapture definition in RunResults
+
+```yaml
+path: <path to screen capture file>
+stackLines:
+- <StackLine definition>
+- <StackLine definition>
+- ...
+```
+
 
 ### SrcTree and RunResults example
