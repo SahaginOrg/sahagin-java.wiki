@@ -31,10 +31,10 @@ subClassTable:
 |key|detail|
 | ------------- | ------------- |
 |*formatVersion*|The format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format specification change has been introduced.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.<ul><li>**type:** single entry map (classes, <[Class Definition](#class-definition)> list)</li><li>**required:** No</li></ul>|
-|*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<ul><li>**type:** map</li><li>**required:** No</li></ul>|
-|*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**type:** map</li><li>**required:** No</li></ul>|
-|*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".<ul><li>**type:** map</li><li>**required:** No</li></ul>|
+|*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.<ul><li>**type:** single entry map (methods, [Method Definition](#method-definition) list)</li><li>**required:** No</li></ul>|
+|*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<ul><li>**type:** single entry map (methods, [Method Definition](#method-definition) list)</li><li>**required:** No</li></ul>|
+|*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**type:** single entry map (classes, [Class Definition](#class-definition) list)</li><li>**required:** No</li></ul>|
+|*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".<ul><li>**type:** single entry map (classes, [Class Definition](#class-definition) list)</li><li>**required:** No</li></ul>|
 
 If **required** value is "No", the entry can be omitted and the value can be null.
 
