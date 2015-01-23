@@ -119,7 +119,7 @@ codeBody:
 |*argVariables*|List of the argument variable name of this method.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
 |*codeBody*|List of the method body code line. Source code comment is not included.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
 
-TODO: about function without class.
+Methods in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy. This specification is mainly for the interoperability with Jenkins JUnit output XML format.
 
 ### CodeLine definition in SrcTree
 
