@@ -137,4 +137,32 @@ code: <Code definition>
 
 ### Code definition in SrcTree
 
+```yaml
+original: <original source code>
+type: <code line type>
+```
+
+### "string" type Code additional definition
+
+```yaml
+value: <string value>
+```
+
+### "method" type Code additional definition
+
+```yaml
+methodKey: <string value>
+args:
+- <Code definition>
+- <Code definition>
+...
+thisInstance: <Code definition>
+```
+
+### "arg" type Code additional definition
+
+```yaml
+argIndex: <method argument index>
+```
+
 ### SrcTree and RunResults example
