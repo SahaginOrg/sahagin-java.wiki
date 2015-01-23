@@ -129,8 +129,8 @@ code: <Code definition>
 
 |entry|description|
 | ------------- | ------------- |
-|*startLine*|Star line number of this code line. This number for the first code line is 1, not 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
-|*endLine*|End line number of this code line. If a statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*startLine*|Star source code line number of this code line. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*endLine*|End source code line number of this code line. If a statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 |*code*|The actual content of this code line.<ul><li>**type:** map</li><li>**required:** Yes</li></ul>|
 
 ### Code definition in SrcTree
@@ -252,7 +252,7 @@ stackLines:
 
 ### LineScreenCapture definition in RunResults
 
-Pair of the screen capture file path and code line the screen capture has been taken.
+LineScreenCapture is the pair of the screen capture file path and code line the screen capture has been taken.
 
 ```yaml
 path: <path to screen capture file>
@@ -266,5 +266,21 @@ stackLines:
 | ------------- | ------------- |
 |*path*|Absolute path to screen capture file. Don't specify relative path since RunResults directory can be moved or copied.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*stackLines*|Structured stack trace information for the code line this screen capture has been taken.<br>The top element of this list represents the stack top code line, which is most recently called code line.<br>If some lines in the stack trace do not exist in SrcTree (this is often the case), these lines are ignored or skipped, and only lines which exist in SrcTree are added to "stackLines".<ul><li>**type:** map list</li><li>**required:** Yes</li></ul>|
+
+### StackLine definition in RunResults
+
+StackLine is the code line for the method body specified by the method key and its code body index.
+
+```yaml
+methodKey: <method key>
+codeBodyIndex: <method code body index>
+line: <code line number>
+```
+
+|entry|description|
+| ------------- | ------------- |
+|*methodKey*|Unique key of the method whose code body contains this StackLine.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*codeBodyIndex*|The method code body index for this StackLine.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*line*|Source code line number of this StackLine. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 
 ### SrcTree and RunResults example
