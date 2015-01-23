@@ -17,7 +17,7 @@ sahagin.jar inclues Java runtime library and report generator.
 
 ### sahagin-standalone.jar
 
-sahagin-standalone.jar is standalone executable jar to generate HTML report. This jar is intended to be used mainly with the runtime libraries other than Java.
+sahagin-standalone.jar is standalone executable jar to generate HTML report. This jar is intended to be used mainly with the Sahagin runtime libraries other than Java.
 
 ### Jenkins Sahagin Plug-in
 
