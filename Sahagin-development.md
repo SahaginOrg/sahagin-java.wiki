@@ -123,5 +123,16 @@ Methods in SrcTree always must be linked to some Class, and even if target progr
 
 ### CodeLine definition in SrcTree
 
+```yaml
+startLine: <code start line number>
+endLine: <code end line number>
+code: <Code definition>
+```
+
+|entry|description|
+| ------------- | ------------- |
+|*startLine*|Star line number of this code line. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*endLine*|End line number of this code line. If a code statement is multi line statement, the CodeLine for this statement is single CodeLine, but the startLine and the endLine are different.<br>This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+
 
 ### SrcTree and RunResults example
