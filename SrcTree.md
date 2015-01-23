@@ -141,8 +141,8 @@ thisInstance: <Code definition>
 |entry|description|
 | ------------- | ------------- |
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
-|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** map</li><li>**required:** No</li></ul>|
+|*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
+|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
 
 ## "arg" type Code additional definition
 
