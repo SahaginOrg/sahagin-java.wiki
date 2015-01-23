@@ -81,7 +81,7 @@ codeBody:
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*capture*|Screen capture setting.<br>Screen capture is taken when sub method call has finished or when test has failed.<dl><dt>"thisLine"</dt><dd>Screen capture is not taken while stepping into the method body except error screen capture. Error screen capture should be taken even while stepping into the "thisLine" method.</dd><dt>"stepIn"</dt><dd>Screen capture is taken even while stepping into the method body. If you want to take screen capture recursively, specify "stepIn" for each method call step.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn")</li><li>**required:** No</li><li>**default:** "thisLine" is default since taking too many screen captures makes test slower.</li></ul>|
 |*argVariables*|List of the argument variable name of this method.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
-|*codeBody*|List of the method body code line. Source code comment is not included.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+|*codeBody*|List of the method body code line. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
 
 Methods in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy. This specification is mainly for the interoperability with Jenkins JUnit output XML format.
 
@@ -99,7 +99,7 @@ code: <Code definition>
 | ------------- | ------------- |
 |*startLine*|Star source code line number of this code line. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 |*endLine*|End source code line number of this code line. If a statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
-|*code*|The actual content of this code line.<ul><li>**type:** map</li><li>**required:** Yes</li></ul>|
+|*code*|The actual content of this code line.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** Yes</li></ul>|
 
 ## Code definition
 
@@ -115,7 +115,7 @@ type: <code line type>
 
 ## "string" type Code additional definition
 
-If type of Code definition is "string", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "string", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
 value: <string value>
@@ -127,7 +127,7 @@ value: <string value>
 
 ## "method" type Code additional definition
 
-If type of Code definition is "method", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "method", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
 methodKey: <string value>
@@ -146,7 +146,7 @@ thisInstance: <Code definition>
 
 ## "arg" type Code additional definition
 
-If type of Code definition is "arg", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "arg", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
 argIndex: <method argument index>
