@@ -260,5 +260,9 @@ stackLines:
 - ...
 ```
 
+|entry|description|
+| ------------- | ------------- |
+|*path*|Absolute path to screen capture file. Don't specify relative path since RunResults directory can be moved or copied.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*stackLines*|Structured stack trace information for the code line this screen capture has been taken. The top element of this list represents the stack top code line, which is most recently called code line.<ul><li>**type:** map list</li><li>**required:** Yes</li></ul>|
 
 ### SrcTree and RunResults example
