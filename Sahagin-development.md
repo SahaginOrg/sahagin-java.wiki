@@ -252,6 +252,8 @@ stackLines:
 
 ### LineScreenCapture definition in RunResults
 
+Pair of the screen capture file path and code line the screen capture has been taken.
+
 ```yaml
 path: <path to screen capture file>
 stackLines:
