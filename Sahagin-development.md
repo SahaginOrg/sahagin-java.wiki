@@ -248,7 +248,7 @@ stackLines:
 | ------------- | ------------- |
 |*message*|Error message string for this run failure.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*stackTrace*|Stack trace string for this run failure.<br>The format of this string is arbitrary.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
-|*stackLines*|Structured stack trace information of this run failure. The top element of this list represents the stack top code line, which is most recently called code line.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+|*stackLines*|Structured stack trace information of this run failure.<br>The top element of this list represents the stack top code line, which is most recently called code line.<br>If some lines in the failure stack trace do not exist in SrcTree (this is often the case), they are ignored or skipped, and only lines which exist in SrcTree are added to "stackLines".<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
 
 ### LineScreenCapture definition in RunResults
 
