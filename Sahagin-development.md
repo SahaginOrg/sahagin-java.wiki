@@ -131,8 +131,10 @@ code: <Code definition>
 
 |entry|description|
 | ------------- | ------------- |
-|*startLine*|Star line number of this code line. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
-|*endLine*|End line number of this code line. If a code statement is multi line statement, the CodeLine for this statement is single CodeLine, but the startLine and the endLine are different.<br>This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*startLine*|Star line number of this code line. This number for the first code line is 1, not 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*endLine*|End line number of this code line. If a code statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*code*|The actual content of this code line.<ul><li>**type:** map</li><li>**required:** Yes</li></ul>|
 
+### Code definition in SrcTree
 
 ### SrcTree and RunResults example
