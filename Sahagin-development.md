@@ -143,15 +143,23 @@ type: <code line type>
 |entry|description|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of m ethod marked by TestDoc marker.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
+|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of method marked by TestDoc marker.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
 
 ### "string" type Code additional definition
+
+If type of Code definition is "string", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
 value: <string value>
 ```
 
+|entry|description|
+| ------------- | ------------- |
+|*value*|The string value this string literal represents.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+
 ### "method" type Code additional definition
+
+If type of Code definition is "method", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
 methodKey: <string value>
@@ -162,10 +170,22 @@ args:
 thisInstance: <Code definition>
 ```
 
+|entry|description|
+| ------------- | ------------- |
+|*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name.<ul><li>**type:** map</li><li>**required:** No</li></ul>|
+
 ### "arg" type Code additional definition
+
+If type of Code definition is "arg", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
 argIndex: <method argument index>
 ```
+
+|entry|description|
+| ------------- | ------------- |
+|*argIndex*|Index of the method argument this Code definition represents. The index number starts with 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 
 ### SrcTree and RunResults example
