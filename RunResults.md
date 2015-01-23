@@ -1,3 +1,5 @@
+RunResults is [Sahagin intermediate data](Intermediate data format).
+
 ## RunResults Definition
 
 RunResults consist of many YAML files and parent directories containing the files. The directory structure is as below:
