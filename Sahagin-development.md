@@ -229,9 +229,27 @@ lineScreenCaptures:
 |entry|description|
 | ------------- | ------------- |
 |*formatVersion*|The format specification version number of this YAML file.<br>See the one of SrcTree definition for detail.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*rootMethodKey*|<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*runFailures*|<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
-|*lineScreenCaptures*|<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+|*rootMethodKey*|Unique key of the executed root method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*runFailures*|List of run failure information such as the error message and the error line. Currently, the length of this list must be 1 or 0. (multiple failures are not supported yet)<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
+|*lineScreenCaptures*|List of screen capture files and code line informations.<ul><li>**type:** map list</li><li>**required:** No</li></ul>|
 
+### RunFailure definition in RunResults
+
+```yaml
+message: <error message>
+stackTrace: <error stack trace string>
+stackLines:
+- <StackLine definition>
+- <StackLine definition>
+...
+lineScreenCaptures:
+- <LineScreenCapture definition>
+- <LineScreenCapture definition>
+...
+```
+
+
+
+### Code definition in SrcTree
 
 ### SrcTree and RunResults example
