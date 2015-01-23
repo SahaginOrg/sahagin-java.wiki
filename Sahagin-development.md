@@ -142,6 +142,12 @@ original: <original source code>
 type: <code line type>
 ```
 
+|entry|description|
+| ------------- | ------------- |
+|*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*type*|Original source code.<ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
+
+
 ### "string" type Code additional definition
 
 ```yaml
