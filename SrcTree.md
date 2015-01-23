@@ -113,7 +113,7 @@ type: <code line type>
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
 
-## "string" type Code additional definition
+### "string" type Code additional definition
 
 If type of [Code definition](#code-definition) is "string", the definition has the below entries in addition to the standard Code definition entries.
 
@@ -125,7 +125,7 @@ value: <string value>
 | ------------- | ------------- |
 |*value*|The string value this string literal represents.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 
-## "method" type Code additional definition
+### "method" type Code additional definition
 
 If type of [Code definition](#code-definition) is "method", the definition has the below entries in addition to the standard Code definition entries.
 
@@ -144,7 +144,7 @@ thisInstance: <Code definition>
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
 |*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
 
-## "arg" type Code additional definition
+### "arg" type Code additional definition
 
 If type of [Code definition](#code-definition) is "arg", the definition has the below entries in addition to the standard Code definition entries.
 
