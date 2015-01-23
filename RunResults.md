@@ -43,7 +43,7 @@ lineScreenCaptures:
 |*formatVersion*|The format specification version number of this YAML file.<br>See the one of SrcTree definition for detail.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*rootMethodKey*|Unique key of the executed root method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*runFailures*|List of run failure information such as the error message and the error line. Currently, the length of this list must be 1 or 0. (multiple failures are not supported yet)<ul><li>**type:** [RunFailure](#runfailure-definition) list</li><li>**required:** No</li></ul>|
-|*lineScreenCaptures*|List of screen capture files and code line informations.<br>This includes run failure screen capture information.<ul><li>**type:** [LineScreenCapture](#line-screen-capture-definition) list</li><li>**required:** No</li></ul>|
+|*lineScreenCaptures*|List of screen capture files and code line informations.<br>This includes run failure screen capture information.<ul><li>**type:** [LineScreenCapture](#linescreencapture-definition) list</li><li>**required:** No</li></ul>|
 
 ## RunFailure definition
 
