@@ -265,6 +265,6 @@ stackLines:
 |entry|description|
 | ------------- | ------------- |
 |*path*|Absolute path to screen capture file. Don't specify relative path since RunResults directory can be moved or copied.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*stackLines*|Structured stack trace information for the code line this screen capture has been taken. The top element of this list represents the stack top code line, which is most recently called code line.<ul><li>**type:** map list</li><li>**required:** Yes</li></ul>|
+|*stackLines*|Structured stack trace information for the code line this screen capture has been taken.<br>The top element of this list represents the stack top code line, which is most recently called code line.<br>If some lines in the stack trace do not exist in SrcTree (this is often the case), these lines are ignored or skipped, and only lines which exist in SrcTree are added to "stackLines".<ul><li>**type:** map list</li><li>**required:** Yes</li></ul>|
 
 ### SrcTree and RunResults example
