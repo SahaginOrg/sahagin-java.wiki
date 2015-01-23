@@ -37,7 +37,7 @@ The intermediate data consists of "SrcTree" and "RunResults".
 SrcTree YAML format is as below:
 
 ```yaml
-formatVersion: <Version number>
+formatVersion: <version number>
 rootMethodTable:
   methods:
   - <Method definition>
@@ -62,7 +62,7 @@ subClassTable:
 
 |key|detail|
 | ------------- | ------------- |
-|*formatVersion*|The intermediate data is only temporary data, and its format specification and related logics can be changed without backward compatibility. "formatVersion" represents the format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format change has been introduced.<br>This document is written about the format version "0.4".<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*formatVersion*|The format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format specification change has been introduced.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*rootMethodTable*|In Sahagin, test method is called "root method", which means the root element of the SrcTree tree structure, and "rootMethodTable" contains all root method definitions.The definition of the test method varies with the test framework. For example, method annotated with @Test annotation is regarded as test method for JUnit4.<ul><li>**type:** map</li><li>**required:** No</li></ul>|
 |*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<ul><li>**type:** map</li><li>**required:** No</li></ul>|
 |*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**type:** map</li><li>**required:** No</li></ul>|
