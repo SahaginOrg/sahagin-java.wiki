@@ -5,4 +5,6 @@ Other language runtime libraries not necessarily have to adopt this architecture
 
 <img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginArchitecture.jpg" height="450px"/>
 
+[[/images/SahaginArchitecture.jpg]]
+
 <img src="http://blog.trident-qa.com/wp-content/uploads/sites/2/2014/12/SahaginEclipseProject-300x268.jpg" height="450px"/>
