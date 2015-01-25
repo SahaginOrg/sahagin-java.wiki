@@ -56,6 +56,27 @@ public class SampleTest {
 }
 ```
 
+Intermediate data directory:
+```
+<report intermediate data dir>/
+ |
+ +-- runResults/
+ |   |
+ |   +-- test.SampleTest/
+ |      |
+ |      +-- test
+ |
+ +-- captures/
+ |   |
+ |   +-- test.SampleTest/
+ |      |
+ |      +-- test/
+ |         |
+ |         +-- 001.png
+ |
+ +-- srcTree
+```
+
 YAML file "srcTree":
 ```yaml
 formatVersion: '0.4'
@@ -111,15 +132,6 @@ subClassTable:
     qname: org.openqa.selenium.WebDriver
 ```
 
-Directory "runResults":
-```
-runResults
- |
- +-- test.SampleTest
-    |
-    +-- test
-```
-
 YAML file "test":
 ```yaml
 formatVersion: '0.4'
@@ -130,17 +142,6 @@ lineScreenCaptures:
   - methodKey: Ltest/SampleTest;.test()V
     codeBodyIndex: 0
     line: 26
-```
-
-Directory "captures":
-```
-runResults
- |
- +-- test.SampleTest
-    |
-    +-- test
-       |
-       +-- 001.png
 ```
 
 ## Detailed specification
