@@ -28,3 +28,7 @@ This means that if you run test with sahagin.jar and Jenkins Sahagin plug-in, HT
 ## intermediate data format
 
 [[Intermediate data format]]
+
+## Adapter
+
+[[Adapter]]
