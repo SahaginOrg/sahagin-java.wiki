@@ -66,8 +66,7 @@ subMethodTable:
     key: Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
     name: goToUrl
     testDoc: go to page '{url}'
-    argVariables:
-    - url
+    argVariables: [url]
     codeBody:
     - startLine: 21
       endLine: 21
@@ -90,9 +89,7 @@ rootClassTable:
   classes:
   - key: Ltest/SampleTest;
     qname: test.SampleTest
-    methodKeys:
-    - Ltest/SampleTest;.test()V
-    - Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
+    methodKeys: [Ltest/SampleTest;.test()V, Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V]
 subClassTable:
   classes:
   - key: _Additional_org.openqa.selenium.WebDriver
