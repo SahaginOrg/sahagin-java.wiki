@@ -1,4 +1,5 @@
 RunResults is [Sahagin intermediate data](Intermediate data format).
+RunResults parent directory name must be "runResults".
 
 ## RunResults Definition
 
