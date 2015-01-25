@@ -8,7 +8,6 @@ Sahagin intermediate data consists of **SrcTree** and **RunResults**.
 ## SrcTree and RunResults example
 
 JUnit test code:
-
 ```Java
 package test;
 
@@ -41,7 +40,6 @@ public class SampleTest {
 ```
 
 YAML file "srcTree":
-
 ```yaml
 formatVersion: '0.4'
 rootMethodTable:
@@ -97,13 +95,12 @@ subClassTable:
 ```
 
 Directory "runResults":
-
 ```
 runResults
  |
  +-- test.SampleTest
- |  |
- |  +-- test
+    |
+    +-- test
 ```
 
 YAML file "test":
@@ -118,6 +115,16 @@ lineScreenCaptures:
     line: 26
 ```
 
+Directory "captures":
+```
+runResults
+ |
+ +-- test.SampleTest
+    |
+    +-- test
+       |
+       +-- 001.png
+```
 
 ## Detailed specification
 
