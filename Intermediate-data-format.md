@@ -40,7 +40,7 @@ public class SampleTest {
 }
 ```
 
-SrcTree YAML:
+YAML file "srcTree":
 
 ```yaml
 formatVersion: '0.4'
@@ -95,6 +95,29 @@ subClassTable:
   - key: _Additional_org.openqa.selenium.WebDriver
     qname: org.openqa.selenium.WebDriver
 ```
+
+Directory "runResults":
+
+```
+runResults
+ |
+ +-- test.SampleTest
+ |  |
+ |  +-- test
+```
+
+YAML file "test":
+```yaml
+formatVersion: '0.4'
+rootMethodKey: Ltest/SampleTest;.test()V
+lineScreenCaptures:
+- path: '/ ... /captures/test.SampleTest/test/001.png'
+  stackLines:
+  - methodKey: Ltest/SampleTest;.test()V
+    codeBodyIndex: 0
+    line: 26
+```
+
 
 ## Detailed specification
 
