@@ -5,7 +5,7 @@ RunResults is [Sahagin intermediate data](Intermediate data format).
 RunResults consist of many YAML files and parent directories containing the files. The directory structure is as below:
 
 ```
-<RunResults top dir>
+runResults
  |
  +-- <qualified root class name dir>
  |  |
