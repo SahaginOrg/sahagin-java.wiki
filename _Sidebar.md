@@ -6,3 +6,4 @@
         - [[Intermediate data example]]
         - [[SrcTree]]
         - [[RunResults]]
+    - [[Adapter]]
