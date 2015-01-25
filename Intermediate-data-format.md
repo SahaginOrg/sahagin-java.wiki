@@ -7,7 +7,97 @@ Sahagin intermediate data consists of **SrcTree** and **RunResults**.
 
 ## SrcTree and RunResults example
 
-TODO
+JUnit test code:
+
+```Java
+package test;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.sahagin.runlib.external.TestDoc;
+import org.sahagin.runlib.external.adapter.webdriver.WebDriverAdapter;
+
+public class SampleTest {
+    WebDriver driver;
+    
+    @Before
+    public void setUp() {
+        driver = new FirefoxDriver();
+        WebDriverAdapter.setAdapter(driver);
+    }
+    
+    @TestDoc("go to page '{url}'")
+    public void goToUrl(String url) {
+        driver.get(url);        
+    }
+
+    @Test
+    public void test() {
+        goToUrl("http://***.com");
+    }
+}
+```
+
+SrcTree YAML:
+
+```yaml
+formatVersion: '0.4'
+rootMethodTable:
+  methods:
+  - classKey: Ltest/SampleTest;
+    key: Ltest/SampleTest;.test()V
+    name: test
+    codeBody:
+    - startLine: 26
+      endLine: 26
+      code:
+        original: goToUrl("http://www.trident-qa.com");
+        type: method
+        methodKey: Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
+        args:
+        - original: '"http://***.com"'
+          type: string
+          value: 'http://***.com'
+subMethodTable:
+  methods:
+  - classKey: Ltest/SampleTest;
+    key: Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
+    name: goToUrl
+    testDoc: go to page '{url}'
+    argVariables:
+    - url
+    codeBody:
+    - startLine: 21
+      endLine: 21
+      code:
+        original: driver.get(url);
+        type: method
+        methodKey: _Additional_org.openqa.selenium.WebDriver.get
+        args:
+        - original: url
+          type: arg
+          argIndex: 0
+        thisInstance:
+          original: driver
+          type: unknown
+  - classKey: _Additional_org.openqa.selenium.WebDriver
+    key: _Additional_org.openqa.selenium.WebDriver.get
+    name: get
+    testDoc: '「{0}」にページ遷移'
+rootClassTable:
+  classes:
+  - key: Ltest/SampleTest;
+    qname: test.SampleTest
+    methodKeys:
+    - Ltest/SampleTest;.test()V
+    - Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
+subClassTable:
+  classes:
+  - key: _Additional_org.openqa.selenium.WebDriver
+  - qname: org.openqa.selenium.WebDriver
+```
 
 ## Detailed specification
 
