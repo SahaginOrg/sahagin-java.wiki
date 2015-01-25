@@ -3,5 +3,6 @@
 - [[Getting started]]
 - [[Sahagin development]]
     - [[Intermediate data format]]
+        - [[Intermediate data example]]
         - [[SrcTree]]
         - [[RunResults]]
