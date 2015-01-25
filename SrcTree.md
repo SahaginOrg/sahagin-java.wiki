@@ -2,6 +2,7 @@ SrcTree is [Sahagin intermediate data](Intermediate data format).
 
 ##SrcTree definition
 
+SrcTree file name must be "srcTree".
 SrcTree YAML format is as below:
 
 ```yaml
