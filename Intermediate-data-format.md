@@ -18,6 +18,7 @@ Intermediate data directory structure is as below:
  +-- captures/
  |   |
  |   ...
+ |
  +-- srcTree
 ```
 
