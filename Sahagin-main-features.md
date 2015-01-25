@@ -55,7 +55,7 @@ public void inquiryTest_1() {
 
 After executing the test, the HTML report is generated.
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/HTMLReport1.jpg" height="400px"/>
+<img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/HTMLReport1.jpg" height="400px"/>
 
 ## If you use WebDriver commands directly
 
@@ -79,7 +79,7 @@ public void inquiryTest_2() {
 }
 ```
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/HTMLReport2.jpg" height="400px"/>
+<img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/HTMLReport2.jpg" height="400px"/>
 
 ## If you use your own test framework or wrapper
 
@@ -111,7 +111,7 @@ public void inquiryTest_3() {
 }
 ```
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/HTMLReport3.jpg" height="400px"/>
+<img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/HTMLReport3.jpg" height="400px"/>
 
 You don't need to stop using your own method or superclass. Sahagin can be easily integrated into other existing various frameworks.
 
@@ -119,7 +119,7 @@ You don't need to stop using your own method or superclass. Sahagin can be easil
 
 Sahagin HTML report can show test method call hierarchy.
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/HTMLReport4.jpg" height="400px"/>
+<img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/HTMLReport4.jpg" height="400px"/>
 
 You can check your common methods detail easily, and this makes it easy for you to understand the test script detail.
 
@@ -133,13 +133,13 @@ You can easily check the each test step behaviour on HTML report by moving curso
 
 The error line is shown in red on the HTML report.
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/HTMLReport5.jpg" height="400px"/>
+<img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/HTMLReport5.jpg" height="400px"/>
 
 ## View test result on Jenkins
 
 You can add the link to the Sahagin report of each test script on the Jenkins JUnit format test report page by the Sahagin Jenkins plugin.
 
-<img src="https://raw.github.com/wiki/sahaginOrg/sahagin-java/images/SahaginSingleTest.jpg" height="300px"/>
+<img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/SahaginSingleTest.jpg" height="300px"/>
 
 The combination of Jenkins test report and Sahagin report will make it easy to investigate test failures, and to share automated scenario details with your customers or other developers.
 
