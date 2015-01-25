@@ -93,7 +93,7 @@ rootClassTable:
 subClassTable:
   classes:
   - key: _Additional_org.openqa.selenium.WebDriver
-  - qname: org.openqa.selenium.WebDriver
+    qname: org.openqa.selenium.WebDriver
 ```
 
 ## Detailed specification
