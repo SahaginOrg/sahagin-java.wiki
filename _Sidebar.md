@@ -2,6 +2,7 @@
 - [[Sahagin overview]]
 - [[Getting started]]
 - [[Various features]]
+    - [[Sahagin configuration YAML]]
 - [[Sahagin development]]
     - [[Basic architecture]]
     - [[Intermediate data format]]
