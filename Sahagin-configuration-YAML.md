@@ -12,3 +12,20 @@ If you want to change the directory path to sahagin.yml or file name itself:
   ```
 
 - In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
+
+### YAML structure
+
+Configuration YAML structure is as below:
+
+```yaml
+java:
+  testDir: <test code root directory>
+  adapters: <adapter class names>
+common:
+  reportIntermediateDataDir: <intermediate data directory>
+  reportOutputDir: <report directory>
+  runTestOnly: <report generate flag>
+  userLocale: <locale value>
+```
+
+Not all keys are required.
