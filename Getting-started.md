@@ -62,7 +62,7 @@ test {
 ### If you use jar file directory
 Download sahagin-0.3.1.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
 
-You must add JVM argument "-javaagent:\<path to sahagin.jar\>" when you run JUnit tests.
+You must add JVM argument `-javaagent:<path to sahagin.jar>` when you run JUnit tests.
 
 ## 2. Add annotations
 Add @Page annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
