@@ -3,6 +3,7 @@
 - [[Getting started]]
 - [[Various features]]
 - [[Sahagin development]]
+    - [[Basic architecture]]
     - [[Intermediate data format]]
         - [[Intermediate data example]]
         - [[SrcTree]]
