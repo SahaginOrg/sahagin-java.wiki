@@ -28,4 +28,8 @@ common:
   userLocale: <locale value>
 ```
 
-Sahagin configuration file is intended to be used by all language Sahagin runtime libraries.**common** key configurations are used for all languages, and **java** key configurations are only used for Java Sahagin runtime library
+Sahagin configuration file is intended to be used by all language Sahagin runtime libraries.**common** key configurations are used for all languages, and **java** key configurations are only used for Java Sahagin runtime library.
+
+|key|detail|
+| ------------- | ------------- |
+|*formatVersion*|The format specification version number of this YAML file.<br>Usually, this number is the same as the version number of Sahagin release the format specification change has been introduced.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
