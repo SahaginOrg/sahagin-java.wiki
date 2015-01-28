@@ -8,7 +8,7 @@ If you want to change the directory path to sahagin.yml or file name itself:
 
 - Specify the path to Sahagin configuration YAML file by -javaagent option.
   ```
-  -javaagent:<path to sahagin.jar>=<path to sahagin configuration YAML file>
+  -javaagent:<path to sahagin.jar>=<path to sahagin configuration file>
   ```
 
-- In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration YAML file by Post-build Action **Publish Sahagin HTML report** configuration.
+- In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
