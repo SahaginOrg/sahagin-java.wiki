@@ -28,4 +28,4 @@ common:
   userLocale: <locale value>
 ```
 
-Not all keys are required.
+Sahagin configuration file is intended to be used by all language Sahagin runtime libraries.**common** key configurations are used for all languages, and **java** key configurations are only used for Java Sahagin runtime library
