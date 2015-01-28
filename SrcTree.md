@@ -51,7 +51,7 @@ testDoc: <class description>
 methodKeys: <method keys>
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
@@ -74,7 +74,7 @@ codeBody:
   - ...
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*classKey*|Unique key of the class on which this method is defined.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
@@ -96,7 +96,7 @@ endLine: <code end line number>
 code: <Code definition>
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*startLine*|Star source code line number of this code line. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 |*endLine*|End source code line number of this code line. If a statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
@@ -109,7 +109,7 @@ original: <original source code>
 type: <code line type>
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
@@ -122,7 +122,7 @@ If type of [Code definition](#code-definition) is "string", the definition has t
 value: <string value>
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*value*|The string value this string literal represents.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 
@@ -139,7 +139,7 @@ args:
 thisInstance: <Code definition>
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
@@ -153,6 +153,6 @@ If type of [Code definition](#code-definition) is "arg", the definition has the 
 argIndex: <method argument index>
 ```
 
-|entry|description|
+|entry|detail|
 | ------------- | ------------- |
 |*argIndex*|Index of the method argument this Code definition represents. The index number starts with 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
