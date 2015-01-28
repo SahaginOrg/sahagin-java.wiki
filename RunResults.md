@@ -39,7 +39,7 @@ lineScreenCaptures:
 - ...
 ```
 
-|entry|description|
+|key|detail|
 | ------------- | ------------- |
 |*formatVersion*|The format specification version number of this YAML file.<br>See the one of [SrcTree definition](SrcTree) for detail.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*rootMethodKey*|Unique key of the executed root method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
@@ -57,7 +57,7 @@ stackLines:
 - ...
 ```
 
-|entry|description|
+|key|detail|
 | ------------- | ------------- |
 |*message*|Error message string for this run failure.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*stackTrace*|Stack trace string for this run failure.<br>The format of this string is arbitrary.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
@@ -75,7 +75,7 @@ stackLines:
 - ...
 ```
 
-|entry|description|
+|key|detail|
 | ------------- | ------------- |
 |*path*|Absolute path to screen capture file. Don't specify relative path since RunResults directory can be moved or copied.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*stackLines*|Structured stack trace information for the code line this screen capture has been taken.<br>The top element of this list represents the stack top code line, which is most recently called code line.<br>If some lines in the stack trace do not exist in SrcTree (this is often the case), these lines are ignored or skipped, and only lines which exist in SrcTree are added to "stackLines".<ul><li>**type:** [StackLine](#stackline-definition) list</li><li>**required:** Yes</li></ul>|
@@ -90,7 +90,7 @@ codeBodyIndex: <method code body index>
 line: <code line number>
 ```
 
-|entry|description|
+|key|detail|
 | ------------- | ------------- |
 |*methodKey*|Unique key of the method whose code body contains this StackLine.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*codeBodyIndex*|The method code body index for this StackLine.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
