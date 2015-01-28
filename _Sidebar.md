@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Sahagin overview]]
 - [[Getting started]]
+- [[Various features]]
 - [[Sahagin development]]
     - [[Intermediate data format]]
         - [[Intermediate data example]]
