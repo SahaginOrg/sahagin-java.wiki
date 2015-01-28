@@ -19,6 +19,7 @@ Intermediate data directory structure is as below:
  |
  +-- srcTree
 ```
+`<report intermediate data dir>` is specified by the [sahagin.yml reportIntermediateDataDir setting](Sahagin configuration YAML).
 
 - [[Intermediate data example]]
 - Detailed specification
