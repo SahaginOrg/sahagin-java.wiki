@@ -46,4 +46,4 @@ Sahagin configuration file is intended to be used by all language [Sahagin runti
 |key|detail|
 | ------------- | ------------- |
 |*testDir*|Path to the root directory of test Java files.<br>All test methods and methods annotated by @TestDoc must be located under this directory.<br>This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*adapters*|TODO<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
+|*adapters*|Qualified class names of the additional [adapters](Adapter).<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
