@@ -6,7 +6,7 @@ By default, sahagin.yml is assumed to exist on the test execution current direct
 
 If you want to change the directory path to sahagin.yml or file name itself:
 
-- Specify the path to Sahagin configuration YAML file by -javaagent option.
+- Specify the path to Sahagin configuration file by -javaagent option.
   ```
   -javaagent:<path to sahagin.jar>=<path to Sahagin configuration file>
   ```
