@@ -1,0 +1,1 @@
+Sahagin's all configurations are centralized on YAML format configuration file called "sahagin.yml". 
