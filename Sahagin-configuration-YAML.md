@@ -28,7 +28,7 @@ java:
   adapters: <adapter class names>
 ```
 
-Sahagin configuration file is intended to be used by all language Sahagin runtime libraries.
+Sahagin configuration file is intended to be used by all language [Sahagin runtime libraries](Basic architecture).
 - **common** key configurations are used for all languages.
 - **java** key configurations are only used for Java Sahagin runtime library.
 
@@ -37,7 +37,7 @@ Sahagin configuration file is intended to be used by all language Sahagin runtim
 |key|detail|
 | ------------- | ------------- |
 |*reportOutputDir*|Path to the HTML report output root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-report"</li></ul>|
-|*reportIntermediateDataDir*|Path to the [Sahagin intermediate data](Intermediate-data-format) root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-intermediate-data"</li></ul>|
+|*reportIntermediateDataDir*|Path to the [Sahagin intermediate data](Basic architecture) root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-intermediate-data"</li></ul>|
 |*userLocale*|TODO<ul><li>**type:** string ("system" or "en-US" or "ja-JP")</li><li>**required:** No</li><li>**default:** "system"</li></ul>|
 |*runTestOnly*|TODO<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
@@ -47,4 +47,3 @@ Sahagin configuration file is intended to be used by all language Sahagin runtim
 | ------------- | ------------- |
 |*testDir*|TODO<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*adapters*|TODO<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
-
