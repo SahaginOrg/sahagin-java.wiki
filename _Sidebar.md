@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Sahagin main features]]
+- [[Sahagin overview]]
 - [[Getting started]]
 - [[Sahagin development]]
     - [[Intermediate data format]]
