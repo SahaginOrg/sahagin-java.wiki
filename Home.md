@@ -4,4 +4,5 @@ Sahagin provides highly readable HTML test script viewer and test result report.
 
 * [[Sahagin overview]]
 * [[Getting started]]
+* [[Various features]]
 * [[Sahagin development]]
