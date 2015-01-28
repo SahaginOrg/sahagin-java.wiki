@@ -25,7 +25,6 @@ common:
   runTestOnly: <report generate flag>
 java:
   testDir: <test code root directory>
-  adapters: <adapter class names>
 ```
 
 Sahagin configuration file is intended to be used by all language [Sahagin runtime libraries](Basic architecture).
