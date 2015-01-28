@@ -11,7 +11,7 @@ Currently, Sahagin runtime library is implemented only for Java.
 sahagin.jar inclues Java runtime library and report generator.
 
 - If executes test code with sahagin.jar javaagent command line argument, the intermediate data and HTML report are generated.
-- If set true to the common > runTestOnly entry of sahagin.yml, and execute test code with sahagin.jar javaagent command line argument, only the intermediate data is generated. HTML report is not generated.
+- If set true to the [sahagin.yml runTestOnly setting](Sahagin configuration YAML), and execute test code with sahagin.jar javaagent command line argument, only the intermediate data is generated. HTML report is not generated.
 
 ## sahagin-standalone.jar
 
