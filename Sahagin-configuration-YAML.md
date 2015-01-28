@@ -36,8 +36,8 @@ Sahagin configuration file is intended to be used by all language Sahagin runtim
 
 |key|detail|
 | ------------- | ------------- |
-|*reportOutputDir*|TODO<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-report"</li></ul>|
-|*reportIntermediateDataDir*|TODO<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-intermediate-data"</li></ul>|
+|*reportOutputDir*|Path to the HTML report output root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-report"</li></ul>|
+|*reportIntermediateDataDir*|Path to the [Sahagin intermediate data](Intermediate-data-format) root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-intermediate-data"</li></ul>|
 |*userLocale*|TODO<ul><li>**type:** string ("system" or "en-US" or "ja-JP")</li><li>**required:** No</li><li>**default:** "system"</li></ul>|
 |*runTestOnly*|TODO<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
