@@ -1,1 +1,14 @@
-Sahagin's all configurations are centralized on YAML format configuration file called "sahagin.yml". 
+Sahagin's all configurations are centralized on YAML format configuration file called "sahagin.yml".
+
+### File location
+
+By default, sahagin.yml is assumed to exist on the test execution current directory, that is, Java project root directory.
+
+If you want to change the directory path to sahagin.yml or file name itself:
+
+- Specify the path to Sahagin configuration file by -javaagent option.
+  ```
+  -javaagent:<path to sahagin.jar>=path to sahagin configuration YAML
+  ```
+
+- In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
