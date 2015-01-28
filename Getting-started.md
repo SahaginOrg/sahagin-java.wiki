@@ -187,3 +187,7 @@ If you use **Publish JUnit test result report** as Post-build Action, add Additi
 After running your tests, the link to the Sahagin report is added to the JUnit each test result page.
 
 <img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/SahaginSingleTest.jpg"  width="600px"/>
+
+## Next step
+
+If you want to know more about Sahagin features, go to [[Various features]]
