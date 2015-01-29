@@ -68,6 +68,7 @@ name: <not qualified method name (non-unique)>
 testDoc: <method description>
 capture: <capture style>
 argVariables: <argument variable names>
+varLengthArgIndex: <index of variable length argument>
 codeBody:
   - <CodeLine definition>
   - <CodeLine definition>
@@ -82,6 +83,7 @@ codeBody:
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*capture*|Screen capture setting.<br>Screen capture is taken when sub method call has finished or when test has failed.<dl><dt>"thisLine"</dt><dd>Screen capture is not taken while stepping into the method body except error screen capture. Error screen capture should be taken even while stepping into the "thisLine" method.</dd><dt>"stepIn"</dt><dd>Screen capture is taken even while stepping into the method body. If you want to take screen capture recursively, specify "stepIn" for each method call step.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn")</li><li>**required:** No</li><li>**default:** "thisLine" is default since taking too many screen captures makes test slower.</li></ul>|
 |*argVariables*|List of the argument variable name of this method.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
+|*varLengthArgIndex*|Index of the variable length argument, which some programming languages support.<br>Only last one argument of the method can be variable length argument.<br>Set -1 if this method does not have a variable length argument.<ul><li>**type:** integer</li><li>**required:** No</li><li>**default:** -1</li></ul>|
 |*codeBody*|List of the method body code line. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
 
 Methods in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy. This specification is mainly for the interoperability with Jenkins JUnit output XML format.
