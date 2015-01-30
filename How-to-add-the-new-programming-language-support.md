@@ -4,4 +4,6 @@ The Sahagin runtime library is called during test execution, and generates the [
 - The [[SrcTree]] generation logic, which analyzes the test class definition and test method code body statically and generate the SrcTree.
 - The [[RunResults]] generation logic, which hooks to the test method call and test code body each line execution at runtime and generates the RunResults.
 
-## Sahagin runtime library implementation example
+## Sahagin runtime library implementation example in Java
+
+We explain how the Java Sahagin runtime libary is implemented. This explanation will help you implement the Sahagin runtime library for the new language.
