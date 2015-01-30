@@ -11,4 +11,4 @@ We explain how the Java Sahagin runtime libary is implemented. This explanation 
 ### SrcTreeGenerator
 
 This logic generates SrcTree.
-SrcTreeGenerator reads all java text files (not class files) for test code and analyzes them by the [ASTParser](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fjdt%2Fcore%2Fdom%2FASTParser.html), which is the core module of the [JDT](http://projects.eclipse.org/projects/eclipse.jdt), and used to parse Java source code and generate the abstract syntax tree in Eclipse IDE.
+SrcTreeGenerator reads all java text files (not class files) for test code and analyzes them by the [ASTParser](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fjdt%2Fcore%2Fdom%2FASTParser.html), which is the core module of the [JDT](http://projects.eclipse.org/projects/eclipse.jdt) and used to parse Java source code and generate the abstract syntax tree in Eclipse IDE.
