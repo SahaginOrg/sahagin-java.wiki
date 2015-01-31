@@ -21,3 +21,15 @@ First, visit the all method declaration ASTs (Abstract Syntax Trees) generated f
 - **rootClassTable:** generated from the classes which have root methods.
 - **subMethodTable:** generated from the methods annotated by @TestDoc annotation.
 - **subClassTable:** generated from the classes which have sub methods but do not have root method.
+
+All code bodies of TestMethods are still empty at this step.
+
+We use the unique key assigned to each class and method AST by ASTParser as the unique key of the TestClass and the TestMethod.
+
+Second, visit the all method declaration AST again, and generate code bodies of the TestMethods from the method code body ASTs.
+
+We get the SrcTree object on memory after these two step, and then convert it to YAML string and write to srcTree file.
+
+### RunResultsGenerateHookSetter
+
+TODO
