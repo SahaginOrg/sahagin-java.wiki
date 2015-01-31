@@ -32,4 +32,6 @@ We get the SrcTree object on memory after these two step, and then convert it to
 
 ### RunResultsGenerateHookSetter
 
+This logic generates RunResults and related screen captures.
+
 TODO
