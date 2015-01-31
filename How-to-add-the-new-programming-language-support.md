@@ -6,7 +6,7 @@ The Sahagin runtime library is called during test execution, and generates the [
 
 ## Sahagin runtime library implementation example in Java
 
-We explain how the Java Sahagin runtime libary is implemented. This explanation will help you implement the Sahagin runtime library for the new language.
+We explain how the Java Sahagin runtime libary for JUnit4 and WebDriver is implemented. This explanation will help you implement the Sahagin runtime library for the new language.
 
 ### SrcTreeGenerator
 
@@ -16,3 +16,8 @@ SrcTreeGenerator reads all java text files (not class files) for test code and a
 SrcTree generation by ASTParser is two step process.
 
 First, visit the all method declaration ASTs (Abstract Syntax Trees) generated from the test source code by the ASTParser, and generate the following tables.
+
+- **rootMethodTable:** generated from the methods annotated by @Test annotation.
+- **rootClassTable:** generated from the classes which have root methods.
+- **subMethodTable:** generated from the methods annotated by @TestDoc annotation.
+- **subClassTable:** generated from the classes which have sub methods but do not have root method.
