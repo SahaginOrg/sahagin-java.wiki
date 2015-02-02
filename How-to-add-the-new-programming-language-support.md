@@ -39,4 +39,4 @@ RunResultsGenerateHookSetter catches every invocations of the method annotated b
 
 RunResultsGenerateHookSetter checks each line of each method, and if invocation of the method annotated by @TestDoc is found, adds the hook event after the method invocation line by byte code manipulation with Javassist. The event takes screen capture and gets Java stackTrace information and generates stack trace lines with the already generated SrcTree information.
 
-
+In some programming languages which do not have the powerful byte code manipulation library like  Javassist, it may be difficult to hook each code line of the method. If you implement the Sahagin runtime library for such languages, you can hook each method invocation by some [AOP](http://en.wikipedia.org/wiki/Aspect-oriented_programming) library or any other method invocation listener mechanism. 
