@@ -119,6 +119,21 @@ public class SampleTest {
 
 This instance is used to take screen captures.
 
+If you use FluentLenium instead of WebDriver, use FluentLeniumAdapter instead of WebDriverAdapter.
+
+```java
+import org.sahagin.runlib.external.adapter.fluentlenium.FluentLeniumAdapter;
+
+public class SampleTest extends FluentTest {
+
+  @Before
+  public void setUp() {
+      FluentLeniumAdapter.setAdapter(this);
+      ...
+  }
+}
+```
+
 ## 4. Create configuration file sahagin.yml
 
 Create a file "sahagin.yml" on the Java project root directory.
