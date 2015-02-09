@@ -2,7 +2,7 @@ You can add the new programming language support to Sahagin by implementing the 
 
 The Sahagin runtime library is called during test execution, and generates the [intermediate data](Intermediate data format). You have to implement the following two logic in the Sahagin runtime library.
 - The [[SrcTree]] generation logic, which analyzes the test class definition and test method code body statically and generates the SrcTree.
-- The [[RunResults]] generation logic, which hooks to the test method call and test code body each line execution at runtime and generates the RunResults.
+- The [[RunResults]] generation logic, which hooks to the test method call and test code line execution at runtime and generates the RunResults.
 
 ## Sahagin runtime library implementation example in Java
 
