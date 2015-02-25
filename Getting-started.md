@@ -18,18 +18,20 @@ Add dependency to your pom.xml file and add test execution JVM argument.
     </dependency>
   </dependencies>
   ...
-  <plugins>
-    <plugin>
-      <groupId>org.apache.maven.plugins</groupId>
-      <artifactId>maven-surefire-plugin</artifactId>
-      <version>2.18(or any other version)</version>
-      <configuration>
-        <argLine>
-          -javaagent:${settings.localRepository}/org/sahagin/sahagin/${sahagin.version}/sahagin-${sahagin.version}.jar
-        </argLine>
-      </configuration>
-    </plugin>
-  </plugins>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>2.18(or any other version)</version>
+        <configuration>
+          <argLine>
+            -javaagent:${settings.localRepository}/org/sahagin/sahagin/${sahagin.version}/sahagin-${sahagin.version}.jar
+          </argLine>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
 ```
 
 ### If you use Gradle
