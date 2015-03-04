@@ -37,6 +37,8 @@ lineScreenCaptures:
 - <LineScreenCapture definition>
 - <LineScreenCapture definition>
 - ...
+screenWidth: <screen width pixel>
+screenHeight: <screen height pixel>
 ```
 
 |key|detail|
@@ -45,6 +47,12 @@ lineScreenCaptures:
 |*rootMethodKey*|Unique key of the executed root method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*runFailures*|List of run failure information such as the error message and the error line. Currently, the length of this list must be 1 or 0. (multiple failures are not supported yet)<ul><li>**type:** [RunFailure](#runfailure-definition) list</li><li>**required:** No</li></ul>|
 |*lineScreenCaptures*|List of screen capture files and code line informations.<br>This includes run failure screen capture information.<ul><li>**type:** [LineScreenCapture](#linescreencapture-definition) list</li><li>**required:** No</li></ul>|
+|*screenWidth*|Pixel width of the browser or desktop screen for the all screen captures taken while this test run.<br>If this width is not specified, the screen width is assumed to be the same as the screen capture width.<ul><li>**type:** integer</li><li>**required:** No</li></ul>|
+|*screenHeight*|Pixel height of the browser or desktop screen for the all screen captures taken while this test run.<br>If this height is not specified, the screen height is assumed to be the same as the screen capture height.<ul><li>**type:** integer</li><li>**required:** No</li></ul>|
+
+ <screen width pixel>
+screenHeight: <screen height pixel>
+
 
 ## RunFailure definition
 
