@@ -50,10 +50,6 @@ screenHeight: <screen height pixel>
 |*screenWidth*|Pixel width of the browser or desktop screen for the all screen captures taken while this test run.<br>If this width is not specified, the screen width is assumed to be the same as the screen capture width.<ul><li>**type:** integer</li><li>**required:** No</li></ul>|
 |*screenHeight*|Pixel height of the browser or desktop screen for the all screen captures taken while this test run.<br>If this height is not specified, the screen height is assumed to be the same as the screen capture height.<ul><li>**type:** integer</li><li>**required:** No</li></ul>|
 
- <screen width pixel>
-screenHeight: <screen height pixel>
-
-
 ## RunFailure definition
 
 ```yaml
