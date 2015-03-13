@@ -139,6 +139,7 @@ args:
 - <Code definition>
 - ...
 thisInstance: <Code definition>
+childInvoke: <child invocation flag>
 ```
 
 |key|detail|
@@ -146,6 +147,7 @@ thisInstance: <Code definition>
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
 |*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
+|*childInvoke*|Child invocation flag.<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
 ### "arg" type Code additional definition
 
