@@ -121,7 +121,7 @@ public class SampleTest {
 
 This instance is used to take screen captures.
 
-If you use FluentLenium instead of WebDriver, use FluentLeniumAdapter instead of WebDriverAdapter.
+If you use FluentLenium, use FluentLeniumAdapter.
 
 ```java
 import org.sahagin.runlib.external.adapter.fluentlenium.FluentLeniumAdapter;
@@ -131,6 +131,23 @@ public class SampleTest extends FluentTest {
   @Before
   public void setUp() {
       FluentLeniumAdapter.setAdapter(this);
+      ...
+  }
+}
+```
+
+If you use Appium, use AppiumAdapter.
+You can also use SelendroidAdapter and IOSDriverAdapter.
+
+```java
+import org.sahagin.runlib.external.adapter.appium.AppiumAdapter;
+
+public class SampleTest {
+
+  @Before
+  public void setUp() {
+      wd = new AndroidDriver(...);
+      AppiumAdapter.setAdapter(wd);
       ...
   }
 }
