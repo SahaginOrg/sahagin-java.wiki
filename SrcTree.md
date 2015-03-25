@@ -114,7 +114,7 @@ type: <code line type>
 |key|detail|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "unknown")</li><li>**required:** Yes</li></ul>|
+|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"localVarAssign"</dt><dd>Value assignment to the local variable.<br>If a local variable is declared but not assigned initial value on the same line, the code is not regarded as "localVarAssign".</dd><dt>"localVar"</dt><dd>Reference to the local variable.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "localVarAssign" or "localVar" or "unknown")</li><li>**required:** Yes</li></ul>|
 
 ### "string" type Code additional definition
 
@@ -167,8 +167,14 @@ If type of [Code definition](#code-definition) is "localVarAssign", the definiti
 
 ```yaml
 name: <local variable name>
-value: <local variable value>
+value: <Code definition>
 ```
+
+|key|detail|
+| ------------- | ------------- |
+|*name*|Local variable name.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*value*|Value assigned to this local variable.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** Yes</li></ul>|
+
 ### "localVar" type Code additional definition
 
 If type of [Code definition](#code-definition) is "localVar", the definition has the below entries in addition to the standard Code definition entries.
@@ -176,3 +182,7 @@ If type of [Code definition](#code-definition) is "localVar", the definition has
 ```yaml
 name: <local variable name>
 ```
+
+|key|detail|
+| ------------- | ------------- |
+|*name*|Local variable name.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
