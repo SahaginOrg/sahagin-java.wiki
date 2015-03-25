@@ -160,3 +160,19 @@ argIndex: <method argument index>
 |key|detail|
 | ------------- | ------------- |
 |*argIndex*|Index of the method argument this Code definition represents. The index number starts with 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+
+### "localVarAssign" type Code additional definition
+
+If type of [Code definition](#code-definition) is "localVarAssign", the definition has the below entries in addition to the standard Code definition entries.
+
+```yaml
+name: <local variable name>
+value: <local variable value>
+```
+### "localVar" type Code additional definition
+
+If type of [Code definition](#code-definition) is "localVar", the definition has the below entries in addition to the standard Code definition entries.
+
+```yaml
+name: <local variable name>
+```
