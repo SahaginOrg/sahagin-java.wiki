@@ -1,6 +1,6 @@
 ## What is Sahagin?
 
-The short answer is, "The tool which generates readable tabular test result report from the Selenium WebDriver test programs whose method definitions are annotated with the descriptions".
+The short answer is, "The tool which generates readable tabular test result report from the Selenium WebDriver test programs whose method definitions have the description annotations".
 
 Although there are many tabular test script maintenance tools such as Selenium IDE, Sahagin is characteristic in that it makes test scripts readable without losing the "flexible descriptive power" and the "maintainability" provided by the programming language as much as possible.
 
