@@ -44,6 +44,6 @@ In this case, you should take screen capture only for the code line top level me
 AssertThat(page.getUser(), is("user"));
 ```
 
-Three methods (AssertThat, getUser, is) will be hooked, but should take screen capture only for AssertThat method. Taking screen captures too much makes test slow, and besides, screen captures other than code line top level method are not used and just ignored in Sahagin HTML report. 
+Three methods (AssertThat, getUser, is) will be hooked, but should take screen capture only for AssertThat method. Taking screen captures too many times makes test slow, and besides, screen captures other than code line top level method are not used and just ignored in Sahagin HTML report. 
 
 
