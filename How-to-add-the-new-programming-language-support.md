@@ -16,7 +16,7 @@ SrcTreeGenerator reads all java text files (not class files) for test code and a
 
 SrcTree generation by ASTParser is two step process.
 
-First, visit the all method declaration ASTs (Abstract Syntax Trees) generated from the test source code by the ASTParser, and generate the following tables.
+First, visit the all method ASTs (Abstract Syntax Trees) generated from the test source code by the ASTParser, and generate the following tables.
 
 - **rootMethodTable:** generated from the methods annotated by @Test annotation.
 - **rootClassTable:** generated from the classes which have root methods.
@@ -25,7 +25,7 @@ First, visit the all method declaration ASTs (Abstract Syntax Trees) generated f
 
 All code bodies of TestMethods are still empty at this step.
 
-Second, visit the all method declaration AST again, and generate code bodies of the TestMethods from the method code body ASTs.
+Second, visit the all method ASTs again, and generate code bodies of the TestMethods from the method code body ASTs.
 
 We get the SrcTree object on memory after these two step, and then convert it to YAML string and write to srcTree file.
 
