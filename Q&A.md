@@ -51,3 +51,6 @@ At this time, WebDriver instance passed to setAdapter method is used only for ta
 
 #### Q: I want to change sahagin.yml path or file name
 **A:** See [[Sahagin configuration YAML#file-location]]
+
+#### Q: I want to change Sahagin report output directory
+**A:** Change "reportOutputDir". See [[Sahagin configuration YAML#yaml-structure]] for detail.
