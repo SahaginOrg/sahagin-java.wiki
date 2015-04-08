@@ -48,3 +48,6 @@ public class SampleTest {
 ```
 
 At this time, WebDriver instance passed to setAdapter method is used only for taking screen capture. But you should always call setAdapter method even if you don't need to take screen capture since this WebDriver instance may be used for other purpose in the future.
+
+#### Q: I want to change sahagin.yml path or file name
+**A:** See [[Sahagin configuration YAML#file-location]]
