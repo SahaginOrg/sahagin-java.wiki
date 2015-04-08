@@ -3,6 +3,7 @@
 - [[Getting started]]
 - [[Various features]]
     - [[Sahagin configuration YAML]]
+- [[Q&A]]
 - [[Sahagin development]]
     - [[Basic architecture]]
     - [[Intermediate data format]]
