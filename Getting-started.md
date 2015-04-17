@@ -202,8 +202,6 @@ First, go to **Manage Jenkins** > **Manage Plugins** > **Available** and find **
 
 <img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/JenkinsUpdateCenter.jpg" width="600px"/>
 
-The current latest version of Sahagin is "0.7". Even if you should find both version "0.2.1" and "0.7", just ignore "0.2.1" and choose "0.7".
-
 Then, go to the project configuration page, select Post-build Action **Publish Sahagin HTML report**, and specify the path to sahagin.yml.
 
 <img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/PublishReport.jpg" width="600px"/>
