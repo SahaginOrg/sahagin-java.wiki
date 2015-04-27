@@ -148,7 +148,7 @@ The combination of Jenkins test report and Sahagin report will make it easy to i
 The current latest version of Sahagin supports:
 
 - Java1.6 or later
-- JUnit
+- JUnit4, JUnit3, TestNG
 - Selenium WebDriver, FluentLenium, Appium, Selendroid, ios-driver
 
 If you want support for other test frameworks or languages, please request us by creating new [issue](https://github.com/SahaginOrg/sahagin-java/issues).
