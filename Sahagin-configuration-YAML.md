@@ -45,3 +45,4 @@ Sahagin configuration file is intended to be used by all language [Sahagin runti
 |key|detail|
 | ------------- | ------------- |
 |*testDir*|Path to the root directory of test Java files.<br>All test methods and methods annotated by @TestDoc must be located under this directory.<br>This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*testFramework*|Sahagin assumes tests are executed by this test framework.<dl><dt>"jUnit4"</dt><dd>Assume all tests are executed by JUnit4.</dd><dt>"jUnit3"</dt><dd>Assume all tests are executed by JUnit3.</dd><dt>"testNG"</dt><dd>Assume all tests are executed by TestNG.</dd></dl><ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "jUnit4"</li></ul>|
