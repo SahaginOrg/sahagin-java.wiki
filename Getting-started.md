@@ -2,7 +2,7 @@
 
 ### If you use Maven
 
-Add dependency to your pom.xml file and add test execution JVM argument.
+Add dependency and test execution JVM argumment to your pom.xml file.
 
 ```xml
   <properties>
@@ -35,7 +35,8 @@ Add dependency to your pom.xml file and add test execution JVM argument.
 ```
 
 ### If you use Gradle
-Add dependency to your build.gradle file and add test execution JVM argument.
+
+Add dependency and test execution JVM argumment to your build.gradle file.
 
 ```groovy
 // use the current latest version
