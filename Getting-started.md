@@ -102,7 +102,7 @@ public class ContactPage {
 
 ## 3. Screen capture set up
 
-To take screen captures, set WebDriver instance used in each test with WebDriverAdapter.setAdapter method in JUnit @Before method or other test set up method.
+To take screen captures, call WebDriverAdapter.setAdapter method with WebDriver instance used in each test at JUnit @Before method or other test set up method.
 
 ```java
 import org.sahagin.runlib.external.adapter.webdriver.WebDriverAdapter;
