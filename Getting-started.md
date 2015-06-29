@@ -118,8 +118,6 @@ public class SampleTest {
 }
 ```
 
-This instance is used to take screen captures.
-
 If you use FluentLenium, use FluentLeniumAdapter.
 
 ```java
