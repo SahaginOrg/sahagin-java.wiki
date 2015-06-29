@@ -100,11 +100,9 @@ public class ContactPage {
 - Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
 - @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, `assertEquals(contactPage.getName(), 'user A')` becomes "check that name equals to 'user A'", for example.
 
-## 3. Add single statement to the test set up method
+## 3. Screen capture set up
 
-Set a WebDriver instance used to take screen captures.
-
-Set up WebDriver instance used in each test to WebDriverAdapter.setAdapter method on JUnit @Before method or other test set up method.
+To take screen captures, set WebDriver instance used in each test with WebDriverAdapter.setAdapter method in JUnit @Before method or other test set up method.
 
 ```java
 import org.sahagin.runlib.external.adapter.webdriver.WebDriverAdapter;
