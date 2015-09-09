@@ -88,7 +88,7 @@ public class ContactPage {
     }
 
     @TestDoc("set mail address '{0}'")
-    public void setMain(String email) {
+    public void setMail(String email) {
         ....
     }
 
