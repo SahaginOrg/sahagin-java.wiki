@@ -78,7 +78,7 @@ import org.sahagin.runlib.external.TestDoc;
 public class ContactPage {
     
     @TestDoc("set name '{name}'")
-    public void setName(String user) {
+    public void setName(String name) {
         ....
     }
     
