@@ -153,7 +153,7 @@ The current latest version of Sahagin supports:
 
 If you want support for other test frameworks or languages, please request us by creating new [issue](https://github.com/SahaginOrg/sahagin-java/issues).
 
-Sahagin is designed to be easily extended to other Java test frameworks such as TestNG or other programming languages such as Ruby or Python.
+Sahagin is designed to be easily extended to other Java test frameworks or other programming languages such as Ruby or Python.
 
 ## Next step
 
