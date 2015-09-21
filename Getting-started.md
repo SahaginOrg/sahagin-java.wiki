@@ -219,4 +219,4 @@ After running your tests, the link to the Sahagin report is added to the JUnit e
 
 ## Next step
 
-If you want to know more about Sahagin features, go to [[Various features]]
+If you want to know more about Sahagin features, go to [[Various features]].
