@@ -53,11 +53,11 @@ Intermediate data directory:
 
 YAML file "srcTree":
 ```yaml
-formatVersion: '0.4'
+formatVersion: '0.8'
 rootMethodTable:
   methods:
-  - classKey: Ltest/SampleTest;
-    key: Ltest/SampleTest;.test()V
+  - classKey: test.SampleTest
+    key: test.SampleTest.test-void
     name: test
     codeBody:
     - startLine: 26
@@ -65,15 +65,15 @@ rootMethodTable:
       code:
         original: goToUrl("http://www.trident-qa.com");
         type: method
-        methodKey: Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
+        methodKey: test.SampleTest.goToUrl-String
         args:
         - original: '"http://***.com"'
           type: string
           value: 'http://***.com'
 subMethodTable:
   methods:
-  - classKey: Ltest/SampleTest;
-    key: Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V
+  - classKey: test.SampleTest
+    key: test.SampleTest.goToUrl-String
     name: goToUrl
     testDoc: go to page '{url}'
     argVariables: [url]
@@ -83,7 +83,7 @@ subMethodTable:
       code:
         original: driver.get(url);
         type: method
-        methodKey: _Additional_org.openqa.selenium.WebDriver.get
+        methodKey: org.openqa.selenium.WebDriver.get
         args:
         - original: url
           type: arg
@@ -91,29 +91,29 @@ subMethodTable:
         thisInstance:
           original: driver
           type: unknown
-  - classKey: _Additional_org.openqa.selenium.WebDriver
-    key: _Additional_org.openqa.selenium.WebDriver.get
+  - classKey: org.openqa.selenium.WebDriver
+    key: org.openqa.selenium.WebDriver.get
     name: get
     testDoc: '「{0}」にページ遷移'
 rootClassTable:
   classes:
-  - key: Ltest/SampleTest;
+  - key: test.SampleTest
     qname: test.SampleTest
-    methodKeys: [Ltest/SampleTest;.test()V, Ltest/SampleTest;.goToUrl(Ljava/lang/String;)V]
+    methodKeys: [test.SampleTest.test-void, test.SampleTest.goToUrl-String]
 subClassTable:
   classes:
-  - key: _Additional_org.openqa.selenium.WebDriver
+  - key: org.openqa.selenium.WebDriver
     qname: org.openqa.selenium.WebDriver
 ```
 
 YAML file "test":
 ```yaml
-formatVersion: '0.4'
-rootMethodKey: Ltest/SampleTest;.test()V
+formatVersion: '0.8'
+rootMethodKey: test.SampleTest.test-void
 lineScreenCaptures:
 - path: '/ ... /captures/test.SampleTest/test/001.png'
   stackLines:
-  - methodKey: Ltest/SampleTest;.test()V
+  - methodKey: test.SampleTest.test-void
     codeBodyIndex: 0
     line: 26
 ```
