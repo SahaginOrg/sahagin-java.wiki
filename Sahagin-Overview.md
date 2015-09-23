@@ -13,7 +13,7 @@ If you use WebDriver, it is recommended to create a class for each web page and 
 If you adopt this pattern, add @TestDoc annotation and description to each method defined on each page class.
 
 ```Java
-@Page("Contact page")
+@PageDoc("Contact page")
 public class ContactPage {
     private WebDriver wd;
  
