@@ -181,7 +181,7 @@ Note that Maven executes only tests whose file names are "Test\*.java" or "\*Tes
 
 Run "gradle test" with your build.gradle.
 
-### If you use jar file directory
+### If you use jar file directly
 
 Run test with the javaagent argument.
 
