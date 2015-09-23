@@ -71,7 +71,7 @@ You must add JVM argument `-javaagent:<path to sahagin.jar>` when you run JUnit 
 Add @PageDoc annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
 
 ```java
-import org.sahagin.runlib.external.Page;
+import org.sahagin.runlib.external.PageDoc;
 import org.sahagin.runlib.external.TestDoc;
 
 @PageDoc("Contact page")
