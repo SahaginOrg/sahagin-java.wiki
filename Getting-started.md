@@ -68,13 +68,13 @@ Download sahagin-0.8.1.zip from [here](https://github.com/SahaginOrg/sahagin-jav
 You must add JVM argument `-javaagent:<path to sahagin.jar>` when you run JUnit tests.
 
 ## 2. Add annotations
-Add @Page annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
+Add @PageDoc annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
 
 ```java
 import org.sahagin.runlib.external.Page;
 import org.sahagin.runlib.external.TestDoc;
 
-@Page("Contact page")
+@PageDoc("Contact page")
 public class ContactPage {
     
     @TestDoc("set name '{name}'")
