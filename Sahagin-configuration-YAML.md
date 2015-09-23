@@ -4,14 +4,41 @@ Sahagin's all configurations are centralized on YAML format configuration file c
 
 By default, sahagin.yml is assumed to exist on the test execution current directory, that is, Java project root directory.
 
-If you want to change the directory path to sahagin.yml or file name itself:
+If you want to change the directory path to sahagin.yml or file name itself, specify the path to Sahagin configuration file by `sahagin.configPath` system property as JVM argument.
 
-- Specify the path to Sahagin configuration file by -javaagent option.
-  ```
-  -javaagent:<path to sahagin.jar>=<path to Sahagin configuration file>
-  ```
+If you use Maven, add maven-surefire-plugin argLine:
 
-- In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
+```xml
+<build>
+  <plugins>
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-surefire-plugin</artifactId>
+      <configuration>
+        <argLine>
+          -Dsahagin.configPath={path to Sahagin configuration file}
+        </argLine>
+      </configuration>
+    </plugin>
+  </plugins>
+</build>
+```
+
+If you use Gradle, add systemProperty value:
+
+```Groovy
+test {
+  systemProperty 'sahagin.configPath', 'path to Sahagin configuration file'
+}
+```
+
+If you use sahagin.jar file directly, add JVM argument:
+
+```
+-Dsahagin.configPath=<path to Sahagin configuration file>
+```
+
+In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
 
 ## YAML structure
 
