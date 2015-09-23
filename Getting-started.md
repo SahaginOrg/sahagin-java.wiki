@@ -62,7 +62,7 @@ test {
 
 ```
 
-### If you use jar file directory
+### If you use jar file directly
 Download sahagin-0.8.1.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
 
 You must add JVM argument `-javaagent:<path to sahagin.jar>` when you run JUnit tests.
