@@ -38,7 +38,7 @@ If you use sahagin.jar file directly, add JVM argument:
 -Dsahagin.configPath=<path to Sahagin configuration file>
 ```
 
-In addition to the -javaagent option, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
+In addition to the system property, if you use Jenkins Sahagin plug-in, you need to specify the path to Sahagin configuration file by Post-build Action **Publish Sahagin HTML report** configuration.
 
 ## YAML structure
 
