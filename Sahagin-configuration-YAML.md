@@ -70,7 +70,7 @@ Sahagin configuration file is intended to be used by all language [Sahagin runti
 |*reportOutputDir*|Path to the HTML report output root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-report"</li></ul>|
 |*reportIntermediateDataDir*|Path to the [Sahagin intermediate data](Basic architecture) root directory. This path is absolute path or relative path from this YAML file.<ul><li>**type:** string</li><li>**required:** No</li><li>**default:** "sahagin-intermediate-data"</li></ul>|
 |*userLocale*|Locale used in the report.<dl><dt>"system"</dt><dd>Decide locale from the system locale.</dd><dt>"en-US"</dt><dd>Use en-US locale.</dd><dt>"ja-JP"</dt><dd>Use ja-JP locale.</dd></dl><ul><li>**type:** string ("system" or "en-US" or "ja-JP")</li><li>**required:** No</li><li>**default:** "system"</li></ul>|
-|*runTestOnly*|Used only for sahagin.jar. If true, sahagin.jara does not generate HTML report, only generates intermediate data. See [[Basic architecture]] for detail.<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
+|*runTestOnly*|Used only for sahagin.jar or sahagin-groovy.jar. If true, sahagin.jar (or sahagin-groovy.jar) does not generate HTML report, only generates intermediate data. See [[Basic architecture]] for detail.<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
 ### java key entries
 
