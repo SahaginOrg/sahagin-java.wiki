@@ -1,3 +1,5 @@
+This article explains how to set up Sahagin-Java. If you want to set up Sahagin-Groovy, see [here](https://github.com/SahaginOrg/sahagin-groovy/wiki/Getting-started).
+
 ## 1. sahagin.jar dependency and JVM argument setting
 
 ### If you use Maven
