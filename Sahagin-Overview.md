@@ -145,11 +145,13 @@ The combination of Jenkins test report and Sahagin report will make it easy to i
 
 ## Supported environments
 
-The current latest version of Sahagin supports:
+The current latest version of Sahagin-Java supports:
 
 - Java1.6 or later
 - JUnit4, JUnit3, TestNG
 - Selenium WebDriver, FluentLenium, Appium, Selendroid, ios-driver
+
+For supported environments of Sahagin-Groovy, see [here](https://github.com/SahaginOrg/sahagin-groovy/wiki/Sahagin-Groovy-overview#supported-environments).
 
 If you want support for other test frameworks or languages, please request us by creating new [issue](https://github.com/SahaginOrg/sahagin-java/issues).
 
