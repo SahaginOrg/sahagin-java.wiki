@@ -186,3 +186,11 @@ name: <local variable name>
 |key|detail|
 | ------------- | ------------- |
 |*name*|Local variable name.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+
+### "classInstance" type Code additional definition
+
+If type of [Code definition](#code-definition) is "classInstance", the definition has the below entries in addition to the standard Code definition entries.
+
+|key|detail|
+| ------------- | ------------- |
+|*classKey*|Unique key of the class this code refers to.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
