@@ -198,3 +198,36 @@ classKey: <class key>
 |key|detail|
 | ------------- | ------------- |
 |*classKey*|Unique key of the class this code refers to.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+
+### "step" type Code additional definition
+
+If type of [Code definition](#code-definition) is "step", the definition has the below entries in addition to the standard Code definition entries.
+
+```yaml
+label: <label text>
+text: <step description>
+stepBody:
+  - <CodeLine definition>
+  - <CodeLine definition>
+  - ...
+```
+
+|key|detail|
+| ------------- | ------------- |
+|*label*|Types of this step. This is mainly used to represent BDD step type such as "Given", "When", "Then".<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*text*|Description of this step.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*stepBody*|List of the code line in this step group. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
+
+### "stepLabel" type Code additional definition
+
+If type of [Code definition](#code-definition) is "stepLabel", the definition has the below entries in addition to the standard Code definition entries.
+
+```yaml
+label: <label text>
+text: <step description>
+```
+
+|key|detail|
+| ------------- | ------------- |
+|*label*|Types of this step. This is mainly used to represent BDD step type such as "Given", "When", "Then".<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*text*|Description of this step.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
