@@ -88,16 +88,6 @@ codeBody:
 
 Methods in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy. This specification is mainly for the interoperability with Jenkins JUnit output XML format.
 
-## Field definition
-
-```yaml
-classKey: <class key>
-key: <field key (unique)>
-name: <not qualified field name (non-unique)>
-testDoc: <field description>
-value: <Code definition> 
-```
-
 ## CodeLine definition
 
 Each code line for single statement.
