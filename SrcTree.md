@@ -114,7 +114,7 @@ type: <code line type>
 |key|detail|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"localVarAssign"</dt><dd>Value assignment to the local variable.<br>If a local variable is declared but not assigned initial value on the same line, the code is not regarded as "localVarAssign".</dd><dt>"localVar"</dt><dd>Reference to the local variable.</dd><dt>"classInstance"</dt><dd>Reference to the [class](#class-definition) itself.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "localVarAssign" or "localVar" or "classInstance" or "unknown")</li><li>**required:** Yes</li></ul>|
+|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"localVarAssign"</dt><dd>Value assignment to the local variable.<br>If a local variable is declared but not assigned initial value on the same line, the code is not regarded as "localVarAssign".</dd><dt>"localVar"</dt><dd>Reference to the local variable.</dd><dt>"classInstance"</dt><dd>Reference to the [class](#class-definition) itself.</dd><dt>"step"</dt><dd>Group of some [Code](#code-definition)s. This is mainly used to represent step definition of each step in BDD framework such as Cucumber (But this behaviour is not implemented yet even on Java Sahagin runtime library. #14).</dd><dt>"stepLabel"</dt><dd></dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string (one of "string", "method", "arg", "localVarAssign", "localVar" , "classInstance", "step", "stepLabel", "unknown")</li><li>**required:** Yes</li></ul>|
 
 ### "string" type Code additional definition
 
@@ -146,7 +146,7 @@ childInvoke: <child invocation flag>
 | ------------- | ------------- |
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
-|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents the class name. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
+|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents "classInstance" type Code. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
 |*childInvoke*|If true is specified, this code represents not an invocation of sub method but an invocation of non sub method inherited from the sub method for the methodKey.<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
 ### "arg" type Code additional definition
