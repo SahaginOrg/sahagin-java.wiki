@@ -84,7 +84,7 @@ codeBody:
 |*capture*|Screen capture setting.<br>Screen capture is taken when sub method invocation has finished or when test has failed.<br>Whether sub method invocation screen capture is taken depends on the setting value, but error screen capture is always taken even for "none".<dl><dt>"thisLine"</dt><dd>Screen capture is taken after the method invocation but not taken while stepping into the method body.</dd><dt>"stepIn"</dt><dd>Screen capture is taken after the method invocation and even while stepping into the method body. If you want to take screen capture recursively, specify "stepIn" for each invoked method.</dd><dt>"none"</dt><dd>Screen capture is not taken after the method invocation and while stepping into the method body.</dd><dt>"stepInOnly"</dt><dd>Screen capture is not taken after the method invacation but taken while stepping into the method body.<br>This setting value is not useful, and you never use this value.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn" or "none")</li><li>**required:** No</li><li>**default:** "thisLine" is default. "stepIn" is not default since taking too many screen captures makes test slower.</li></ul>|
 |*argVariables*|List of the argument variable name of this method.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
 |*varLengthArgIndex*|Index of the variable length argument, which some programming languages support.<br>Only last one argument of the method can be variable length argument.<br>Set -1 if this method does not have a variable length argument.<ul><li>**type:** integer</li><li>**required:** No</li><li>**default:** -1</li></ul>|
-|*codeBody*|List of the method body code line. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
+|*codeBody*|List of the method body code lines. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
 
 Methods in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy. This specification is mainly for the interoperability with Jenkins JUnit output XML format.
 
@@ -216,7 +216,7 @@ stepBody:
 | ------------- | ------------- |
 |*label*|Types of this step. This is mainly used to represent BDD step type such as "Given", "When", "Then".<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*text*|Description of this step.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*stepBody*|List of the code line in this step group. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
+|*stepBody*|List of the code lines in this step group. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
 
 ### "stepLabel" type Code additional definition
 
