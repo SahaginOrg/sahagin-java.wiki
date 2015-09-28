@@ -114,7 +114,7 @@ type: <code line type>
 |key|detail|
 | ------------- | ------------- |
 |*original*|Original source code.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"localVarAssign"</dt><dd>Value assignment to the local variable.<br>If a local variable is declared but not assigned initial value on the same line, the code is not regarded as "localVarAssign".</dd><dt>"localVar"</dt><dd>Reference to the local variable.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "localVarAssign" or "localVar" or "unknown")</li><li>**required:** Yes</li></ul>|
+|*type*|<dl><dt>"string"</dt><dd>String literal such as "ABC".</dd><dt>"method"</dt><dd>Invocation of sub method.</dd><dt>"arg"</dt><dd>Reference to the argument of the method this code body belongs to.</dd><dt>"localVarAssign"</dt><dd>Value assignment to the local variable.<br>If a local variable is declared but not assigned initial value on the same line, the code is not regarded as "localVarAssign".</dd><dt>"localVar"</dt><dd>Reference to the local variable.</dd><dt>"classInstance"</dt><dd>Reference to the [class](#class-definition) itself.</dd><dt>"unknown"</dt><dd>Other.</dd></dl><ul><li>**type:** string ("string" or "method" or "arg" or "localVarAssign" or "localVar" or "classInstance" or "unknown")</li><li>**required:** Yes</li></ul>|
 
 ### "string" type Code additional definition
 
