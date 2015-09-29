@@ -79,7 +79,7 @@ codeBody:
 | ------------- | ------------- |
 |*classKey*|Unique key of the class on which this method is defined.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*name*|Non-qualified simple name of this method.<br>This name is not always unique, especially in case method overload.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*name*|Non-qualified simple name of this method.<br>This name is not unique.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*capture*|Screen capture setting.<br>Screen capture is taken when sub method invocation has finished or when test has failed.<br>Whether sub method invocation screen capture is taken depends on the setting value, but error screen capture is always taken even for "none".<dl><dt>"thisLine"</dt><dd>Screen capture is taken after the method invocation but not taken while stepping into the method body.</dd><dt>"stepIn"</dt><dd>Screen capture is taken after the method invocation and even while stepping into the method body. If you want to take screen capture recursively, specify "stepIn" for each invoked method.</dd><dt>"none"</dt><dd>Screen capture is not taken after the method invocation and while stepping into the method body.</dd><dt>"stepInOnly"</dt><dd>Screen capture is not taken after the method invacation but taken while stepping into the method body.<br>This setting value is not useful, and you never use this value.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn" or "none")</li><li>**required:** No</li><li>**default:** "thisLine" is default. "stepIn" is not default since taking too many screen captures makes test slower.</li></ul>|
 |*argVariables*|List of the argument variable name of this method.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
@@ -87,6 +87,22 @@ codeBody:
 |*codeBody*|List of the method body code lines. Source code comment is not included.<ul><li>**type:** [CodeLine](#codeline-definition) list</li><li>**required:** No</li></ul>|
 
 Methods in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy. This specification is mainly for the interoperability with Jenkins JUnit output XML format.
+
+## Field definition
+
+```yaml
+classKey: <class key>
+key: <field key (unique)>
+name: <not qualified field name (non-unique)>
+testDoc: <field description>
+```
+
+|key|detail|
+| ------------- | ------------- |
+|*classKey*|Unique key of the class on which this field is defined.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*key*|Unique key for this field. This key is arbitrary, but must be unique in all fields.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*name*|Non-qualified simple name of this field.<br>This name is not unique.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*testDoc*|Description of this field specified by the TestDoc marker.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 
 ## CodeLine definition
 
