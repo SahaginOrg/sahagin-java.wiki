@@ -27,6 +27,11 @@ subClassTable:
   - <Class definition>
   - <Class definition>
   - ...
+fieldTable:
+  fields:
+  - <Field definition>
+  - <Field definition>
+  - ...
 ```
 
 |key|detail|
@@ -36,6 +41,7 @@ subClassTable:
 |*subMethodTable*|The method which is marked as TestDoc (For example, annotated with @TestDoc annotation in Java. This depends on the implementation of the Sahagin runtime library) and not root method is called "sub method".<ul><li>**type:** single entry map (methods, [Method Definition](#method-definition) list)</li><li>**required:** No</li></ul>|
 |*rootClassTable*|The class or interface which has root method is called "root class".<ul><li>**type:** single entry map (classes, [Class Definition](#class-definition) list)</li><li>**required:** No</li></ul>|
 |*subClassTable*|The class or interface which has sub method but does not have any root method is called "sub class".<ul><li>**type:** single entry map (classes, [Class Definition](#class-definition) list)</li><li>**required:** No</li></ul>|
+|*fieldTable*|The field defined on root class or sub class.<ul><li>**type:** single entry map (fields, [Field Definition](#field-definition) list)</li><li>**required:** No</li></ul>|
 
 If **required** value is "No", the entry can be omitted and the value can be null.
 
