@@ -157,7 +157,7 @@ value: <string value>
 If type of [Code definition](#code-definition) is "method", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
-methodKey: <string value>
+methodKey: <method key>
 args:
 - <Code definition>
 - <Code definition>
@@ -170,7 +170,7 @@ childInvoke: <child invocation flag>
 | ------------- | ------------- |
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
-|*thisInstance*|Code definition of the instance which invokes this method. If this method is static method and invoked with the class name, "thisInstance" represents "classInstance" type Code. If this method is invoked without any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
+|*thisInstance*|Code definition of the instance which qualified this method invocation. If this method is static method and qualified by the class name, "thisInstance" represents "classInstance" type Code. If this method is not qualified by any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
 |*childInvoke*|If true is specified, this code represents not an invocation of sub method but an invocation of non sub method inherited from the sub method for the methodKey.<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
 ### "arg" type Code additional definition
@@ -185,19 +185,19 @@ argIndex: <method argument index>
 | ------------- | ------------- |
 |*argIndex*|Index of the method argument this Code definition represents. The index number starts with 0.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 
-### "localVarAssign" type Code additional definition
+### "varAssign" type Code additional definition
 
-If type of [Code definition](#code-definition) is "localVarAssign", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "varAssign", the definition has the below entries in addition to the standard Code definition entries.
 
 ```yaml
-name: <local variable name>
+variable: <Code definition>
 value: <Code definition>
 ```
 
 |key|detail|
 | ------------- | ------------- |
-|*name*|Local variable name.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*value*|Value assigned to this local variable.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** Yes</li></ul>|
+|*variable*|"localVar" or "field" code.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** Yes</li></ul>|
+|*value*|Value assigned to this local variable or field.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** Yes</li></ul>|
 
 ### "localVar" type Code additional definition
 
@@ -210,6 +210,20 @@ name: <local variable name>
 |key|detail|
 | ------------- | ------------- |
 |*name*|Local variable name.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+
+### "field" type Code additional definition
+
+If type of [Code definition](#code-definition) is "field", the definition has the below entries in addition to the standard Code definition entries.
+
+```yaml
+fieldKey: <field key>
+thisInstance: <Code definition>
+```
+
+|key|detail|
+| ------------- | ------------- |
+|*fieldKey*|Unique key of the field this code refers to.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*thisInstance*|Code definition of the instance which qualified this field reference. If this field is static field and qualified by the class name, "thisInstance" represents "classInstance" type Code. If this field is not qualified by any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
 
 ### "classInstance" type Code additional definition
 
