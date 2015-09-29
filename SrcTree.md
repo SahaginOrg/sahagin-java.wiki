@@ -104,6 +104,8 @@ testDoc: <field description>
 |*name*|Non-qualified simple name of this field.<br>This name is not unique.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this field specified by the TestDoc marker.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 
+Like [Method definition](#Method definition), field in SrcTree always must be linked to some Class, and even if target programming language or test framework does not have the concept of the class, some pseudo class definition must be required according to the namespace or the directory hierarchy.
+
 ## CodeLine definition
 
 Each code line for single statement.
