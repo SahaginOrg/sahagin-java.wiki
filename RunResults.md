@@ -3,24 +3,7 @@ RunResults parent directory name must be "runResults".
 
 ## RunResults Definition
 
-RunResults consist of many YAML files and parent directories containing the files. The directory structure is as below:
-
-```
-runResults
- |
- +-- <qualified root class name dir>
- |  |
- |  +-- <simple root method name file>
- |  +-- <simple root method name file>
- |  +-- ...
- |
- +-- <qualified root class name dir>
- |  |
- |  +-- ...
- ...
-```
-
-Each file has YAML contents which represents the root method run result. The file for the not executed or skipped test is not required.
+RunResults consist of many YAML files. All ancestor files under the RunResults parent directory are handled as YAML files whose contents represent the root method run result. The file for the not executed or skipped test is not required.
  
 ## Root method run result file
 
