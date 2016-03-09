@@ -111,7 +111,7 @@ YAML file "test":
 formatVersion: '0.8'
 rootMethodKey: test.SampleTest.test-void
 lineScreenCaptures:
-- path: '<intermediate data direcotry path>/captures/test.SampleTest/test/001.png'
+- path: '<path to report intermediate data dir>/captures/test.SampleTest/test/001.png'
   stackLines:
   - methodKey: test.SampleTest.test-void
     codeBodyIndex: 0
