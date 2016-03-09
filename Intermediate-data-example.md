@@ -94,7 +94,7 @@ subMethodTable:
   - classKey: org.openqa.selenium.WebDriver
     key: org.openqa.selenium.WebDriver.get
     name: get
-    testDoc: '「{0}」にページ遷移'
+    testDoc: go to the page '{0}'
 rootClassTable:
   classes:
   - key: test.SampleTest
