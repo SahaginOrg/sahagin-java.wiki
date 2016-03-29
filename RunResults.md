@@ -62,7 +62,7 @@ stackLines:
 
 |key|detail|
 | ------------- | ------------- |
-|*path*|Absolute path to screen capture file. Don't specify relative path since RunResults directory can be moved or copied.<br>The screen capture should be taken after the the code line action has been executed, not before.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*path*|Absolute path to screen capture file. Don't specify relative path since RunResults directory can be moved or copied.<br>The screen capture should be taken after the code line action has been executed, not before.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*stackLines*|Structured stack trace information for the code line this screen capture has been taken.<br>The top element of this list represents the stack top code line, which is most recently called code line.<br>If some lines in the stack trace do not exist in SrcTree (this is often the case), these lines are ignored or skipped, and only lines which exist in SrcTree are added to "stackLines".<ul><li>**type:** [StackLine](#stackline-definition) list</li><li>**required:** Yes</li></ul>|
 
 ## StackLine definition
