@@ -53,7 +53,7 @@ Intermediate data directory:
 
 YAML file "srcTree":
 ```yaml
-formatVersion: '0.8'
+formatVersion: '0.9'
 rootMethodTable:
   methods:
   - classKey: test.SampleTest
@@ -108,10 +108,12 @@ subClassTable:
 
 YAML file "test":
 ```yaml
-formatVersion: '0.8'
+formatVersion: '0.9'
 rootMethodKey: test.SampleTest.test-void
+executionTime: 3000
 lineScreenCaptures:
 - path: '<path to report intermediate data dir>/captures/test.SampleTest/test/001.png'
+  executionTime: 2500
   stackLines:
   - methodKey: test.SampleTest.test-void
     codeBodyIndex: 0
