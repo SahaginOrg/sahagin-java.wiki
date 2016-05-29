@@ -59,7 +59,7 @@ methodKeys: <method keys>
 
 |key|detail|
 | ------------- | ------------- |
-|*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes, and a class always must have the same key value.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*type*|<dl><dt>"page"</dt><dd>This class is marked as Page by @PageDoc annotation or any other marker.</dd><dt>"class"</dt><dd>Other.</dd></dl>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<ul><li>**type:** string ("page" or "class")</li><li>**required:** No</li><li>**default:** "class"</li></ul>|
 |*testDoc*|Description of this class specified by the TestDoc or PageDoc marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
@@ -84,7 +84,7 @@ codeBody:
 |key|detail|
 | ------------- | ------------- |
 |*classKey*|Unique key of the class on which this method is defined.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*key*|Unique key for this method. This key is arbitrary, but must be unique in all root methods and sub methods, and a method always must have the same key value.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*name*|Non-qualified simple name of this method.<br>This name is not unique.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this method specified by the TestDoc marker.<br>If this method is not marked but the super method is marked, use the super method marker as the one of this method (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*capture*|Screen capture setting.<br>Screen capture is taken when sub method invocation has finished or when test has failed.<br>Whether sub method invocation screen capture is taken depends on the setting value, but error screen capture is always taken even for "none".<dl><dt>"thisLine"</dt><dd>Screen capture is taken after the method invocation but not taken while stepping into the method body.</dd><dt>"stepIn"</dt><dd>Screen capture is taken after the method invocation and even while stepping into the method body. If you want to take screen capture recursively, specify "stepIn" for each invoked method.</dd><dt>"none"</dt><dd>Screen capture is not taken after the method invocation and while stepping into the method body.</dd><dt>"stepInOnly"</dt><dd>Screen capture is not taken after the method invacation but taken while stepping into the method body.<br>This setting value is not useful, and you never use this value.</dd></dl><ul><li>**type:** string ("thisLine" or "stepIn" or "none")</li><li>**required:** No</li><li>**default:** "thisLine" is default. "stepIn" is not default since taking too many screen captures makes test slower.</li></ul>|
@@ -106,7 +106,7 @@ testDoc: <field description>
 |key|detail|
 | ------------- | ------------- |
 |*classKey*|Unique key of the class on which this field is defined.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
-|*key*|Unique key for this field. This key is arbitrary, but must be unique in all fields.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
+|*key*|Unique key for this field. This key is arbitrary, but must be unique in all fields, and a field always must have the same key value.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*name*|Non-qualified simple name of this field.<br>This name is not unique.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*testDoc*|Description of this field specified by the TestDoc marker.<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 
