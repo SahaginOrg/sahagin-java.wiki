@@ -9,7 +9,7 @@ Add dependency and test execution JVM argumment to your pom.xml file.
 ```xml
   <properties>
     <!-- use the current latest version --> 
-    <sahagin.version>0.9</sahagin.version>
+    <sahagin.version>0.9.2</sahagin.version>
   </properties>
   ...
   <dependencies>
@@ -42,7 +42,7 @@ Add dependency and test execution JVM argumment to your build.gradle file.
 
 ```groovy
 // use the current latest version
-def sahaginVersion = '0.9'
+def sahaginVersion = '0.9.2'
 
 ...
 
@@ -65,7 +65,7 @@ test {
 ```
 
 ### If you use jar file directly
-Download sahagin-0.9.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
+Download sahagin-0.9.2.zip from [here](https://github.com/SahaginOrg/sahagin-java/releases) and add all jar files in the zip file to the Java class path.
 
 You must add JVM argument `-javaagent:<path to sahagin.jar>` when you run JUnit tests.
 
