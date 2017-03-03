@@ -53,8 +53,10 @@ If a method on a superclass is overridden on the subclass of the superclass, bot
 key: <class key (unique)>
 qname: <qualified class name (unique)>
 type: <class type>
+delegateToClassKey: <class key>
 testDoc: <class description>
 methodKeys: <method keys>
+fieldKeys: <field keys>
 ```
 
 |key|detail|
@@ -62,8 +64,10 @@ methodKeys: <method keys>
 |*key*|Unique key for this class (or interface). This key is arbitrary, but must be unique in all root classes and sub classes, and a class always must have the same key value.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*qname*|Qualified name of this class (or interface).<br>Qualified name has a format `<dot separated package name or namespace>.<simple class name>`. Package name or namespace part varies with programming language and test framework.<br>Qualified name of the class must be unique in all root classes and sub classes.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*type*|<dl><dt>"page"</dt><dd>This class is marked as Page by @PageDoc annotation or any other marker.</dd><dt>"class"</dt><dd>Other.</dd></dl>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class.<ul><li>**type:** string ("page" or "class")</li><li>**required:** No</li><li>**default:** "class"</li></ul>|
+|*delegateToClassKey*|TODO|
 |*testDoc*|Description of this class specified by the TestDoc or PageDoc marker.<br>If this class is not marked but the superclass is marked, use the superclass marker as the one of this class (But this behaviour is not implemented yet even on Java Sahagin runtime library. See [#3](/SahaginOrg/sahagin-java/issues/3)).<ul><li>**type:** string</li><li>**required:** No</li></ul>|
 |*methodKeys*|Unique key list of the all methods defined on this class.<br>This list does not include the methods defined on the superclass of this class.<ul><li>**type:** string list</li><li>**required:** No</li></ul>|
+|*fieldKeys*|TODO|
 
 ## Method definition
 
