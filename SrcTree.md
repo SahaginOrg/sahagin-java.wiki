@@ -3,7 +3,7 @@ SrcTree file name must be "srcTree".
 
 ##SrcTree definition
 
-SrcTree YAML format is as below:
+SrcTree YAML format is as the following:
 
 ```yaml
 formatVersion: <version number>
@@ -146,7 +146,7 @@ type: <code line type>
 
 ### "string" type Code additional definition
 
-If type of [Code definition](#code-definition) is "string", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "string", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 value: <string value>
@@ -158,7 +158,7 @@ value: <string value>
 
 ### "method" type Code additional definition
 
-If type of [Code definition](#code-definition) is "method", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "method", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 methodKey: <method key>
@@ -179,7 +179,7 @@ childInvoke: <child invocation flag>
 
 ### "arg" type Code additional definition
 
-If type of [Code definition](#code-definition) is "arg", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "arg", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 argIndex: <method argument index>
@@ -191,7 +191,7 @@ argIndex: <method argument index>
 
 ### "varAssign" type Code additional definition
 
-If type of [Code definition](#code-definition) is "varAssign", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "varAssign", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 variable: <Code definition>
@@ -205,7 +205,7 @@ value: <Code definition>
 
 ### "localVar" type Code additional definition
 
-If type of [Code definition](#code-definition) is "localVar", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "localVar", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 name: <local variable name>
@@ -217,7 +217,7 @@ name: <local variable name>
 
 ### "field" type Code additional definition
 
-If type of [Code definition](#code-definition) is "field", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "field", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 fieldKey: <field key>
@@ -231,7 +231,7 @@ thisInstance: <Code definition>
 
 ### "classInstance" type Code additional definition
 
-If type of [Code definition](#code-definition) is "classInstance", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "classInstance", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 classKey: <class key>
@@ -243,7 +243,7 @@ classKey: <class key>
 
 ### "step" type Code additional definition
 
-If type of [Code definition](#code-definition) is "step", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "step", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 label: <label text>
@@ -262,7 +262,7 @@ stepBody:
 
 ### "stepLabel" type Code additional definition
 
-If type of [Code definition](#code-definition) is "stepLabel", the definition has the below entries in addition to the standard Code definition entries.
+If type of [Code definition](#code-definition) is "stepLabel", the definition has the following entries in addition to the standard Code definition entries.
 
 ```yaml
 label: <label text>
