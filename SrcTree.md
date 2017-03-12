@@ -174,7 +174,7 @@ childInvoke: <child invocation flag>
 | ------------- | ------------- |
 |*methodKey*|Unique key of the invoked sub method.<ul><li>**type:** string</li><li>**required:** Yes</li></ul>|
 |*args*|Code definition list of the argument of this method invocation.<ul><li>**type:** [Code](#code-definition) list</li><li>**required:** No</li></ul>|
-|*thisInstance*|Code definition of the instance which qualified this method invocation. If this method is static method and qualified by the class name, "thisInstance" represents "classInstance" type Code. If this method is not qualified by any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
+|*thisInstance*|Code definition of the instance which qualifies this method invocation. If this method is static method and qualified by the class name, "thisInstance" represents "classInstance" type Code. If this method is not qualified by any instance or class name, "thisInstance" value is null.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** No</li></ul>|
 |*childInvoke*|If true is specified, this code represents not an invocation of sub method but an invocation of non sub method inherited from the sub method for the methodKey.<ul><li>**type:** boolean</li><li>**required:** No</li><li>**default:** false</li></ul>|
 
 ### "arg" type Code additional definition
