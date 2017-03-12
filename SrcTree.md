@@ -129,7 +129,7 @@ code: <Code definition>
 |key|detail|
 | ------------- | ------------- |
 |*startLine*|Star source code line number of this code line. This number starts with 1.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
-|*endLine*|End source code line number of this code line. If a statement is multi-line statement, the CodeLine for this statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
+|*endLine*|End source code line number of this code line. If a statement is multi-line statement, the CodeLine for the statement is single CodeLine, and the startLine and the endLine are different.<ul><li>**type:** integer</li><li>**required:** Yes</li></ul>|
 |*code*|The actual content of this code line.<ul><li>**type:** [Code](#code-definition)</li><li>**required:** Yes</li></ul>|
 
 ## Code definition
