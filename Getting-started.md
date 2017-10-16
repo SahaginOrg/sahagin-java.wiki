@@ -204,6 +204,7 @@ First, go to **Manage Jenkins** > **Manage Plugins** > **Available** and find **
 Then, go to the project configuration page, select Post-build Action **Publish Sahagin HTML report**, and specify the path to sahagin.yml.
 
 <img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/PublishReport.jpg" width="600px"/>
+
 Then, execute JUnit test on Jenkins with pom.xml or build.gradle created above, and the link to the Sahagin report list will be added to the Jenkins build result page.
 
 <img src="https://github.com/SahaginOrg/sahagin-java/blob/master/wiki-images/SahaginAllTest.jpg" width="600px"/>
